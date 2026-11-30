@@ -48,6 +48,7 @@ ALIASES = {
     "mistral-large-3": "mistralai/mistral-large-3",
     "mistral-medium-3-5": "mistralai/mistral-medium-3-5",
     "mistral-small-4": "mistralai/mistral-small-4",
+    "step-5": "stepfun/step-5",
 }
 
 # Tolerances: cents per 1M tokens. Outputs move in coarser steps than inputs.

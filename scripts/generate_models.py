@@ -776,7 +776,8 @@ def model_page_zh(m):
 # Provider order for the hub table, most-searched first. Alphabetical order put
 # Alibaba above OpenAI, which is not what anyone arrives looking for.
 PROVIDER_ORDER = ["OpenAI", "Anthropic", "Google", "DeepSeek", "xAI", "Alibaba",
-                  "ByteDance", "Moonshot", "Z.AI", "MiniMax", "Xiaomi", "Mistral"]
+                  "ByteDance", "Moonshot", "Z.AI", "MiniMax", "Xiaomi", "Mistral",
+                  "StepFun"]
 
 
 def hub_order(m):

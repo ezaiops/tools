@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "models": [
     {
       "id": "gpt-6-2-astra",
@@ -1910,6 +1910,31 @@
       },
       "detail": {
         "verified": "2026-11-14"
+      }
+    },
+    {
+      "id": "step-5",
+      "rank": 20,
+      "name": "Step 5",
+      "provider": "StepFun",
+      "input": 1.0,
+      "output": 2.7,
+      "cached_input": 0.1,
+      "context": "1M",
+      "cny": {
+        "input": 7,
+        "output": 20,
+        "cached_input": 0.7
+      },
+      "note": "600B-total / 27B-active MoE flagship with a 1M context. On OpenRouter since 2026-11-30 at $1/$2.7 per 1M with $0.10 cache reads; the mainland StepFun rate carried over from Step 5 Preview is CNY 7/20 with CNY 0.70 cache hits",
+      "specs": {
+        "Model ID": "stepfun/step-5",
+        "Parameters": "600B total / 27B active",
+        "Context": "1,000,000 tokens",
+        "Architecture": "Sparse MoE"
+      },
+      "detail": {
+        "verified": "2026-12-01"
       }
     }
   ],
