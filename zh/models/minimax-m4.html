@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-zh-static="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniMax M4 API 价格(2026)——每 1M token 成本 | ezaiops tools</title>
+<meta name="description" content="MiniMax M4 每 1M 输入 tokens ¥5、每 1M 输出 tokens ¥20。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="canonical" href="https://tools.ezaiops.com/zh/models/minimax-m4.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/minimax-m4.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/minimax-m4.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/minimax-m4.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="MiniMax M4 API 价格(2026)——每 1M token 成本 | ezaiops tools">
+<meta property="og:description" content="MiniMax M4 每 1M 输入 tokens ¥5、每 1M 输出 tokens ¥20。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does MiniMax M4 cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MiniMax's mainland card lists CNY 5 per 1M input, CNY 20 per 1M output and CNY 0.30 for cache reads. International channels, including OpenRouter, list $0.80/$3.10 with $0.05 cache reads. These are separate regional rate cards, not a currency conversion."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is new in M4 compared with M3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The base model grows from 428B total / 23B active to 2.74T total / 66B active, with native multimodal reasoning and a 1M context. All 68 attention layers use MSA2 sparse attention, which cuts the KV cache per token to roughly a quarter of MSA's, and MFlashKV can keep historical KV on SSD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are M4 weights available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. MiniMax has said it will release the model under an open-weight licence in the coming weeks; at launch the only ways in were the paid API and its coding subscription. Plan around the API price until a licence and files actually appear."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the cheap tier the wrong choice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 2.74T MoE rewards long, high-context agent work, where the cache-read rate matters more than the headline input price. For short, high-volume classification, the M3.1 Flash tier at CNY 1/4 is still the better fit. Also note that open weights are a promise, not a deployment option today."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/i18n.js?v=20261102a"></script><script src="/assets/i18n/common.js?v=20261102a"></script><meta property="og:locale" content="zh_CN"></head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><span class="logo">ez</span>ezaiops <small>工具</small></a>
+    <nav class="site-nav">
+      <a href="/zh/">工具</a>
+      <a href="/zh/models/index.html">模型价格</a>
+      <a href="https://ezaiops.com/" title="ezaiops.com — AI Agent 可观测性与 LLMOps 实战笔记（中文）">博客</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    <div class="lang-switch"><a href="/zh/models/minimax-m4.html" hreflang="zh-CN" class="active" aria-current="page">中文</a><a href="/models/minimax-m4.html?lang=en" hreflang="en">EN</a></div></nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/zh/">首页</a> / <a href="/zh/models/index.html">模型价格</a> / MiniMax M4<a class="main-site-link" href="https://ezaiops.com/">ezaiops.com ↗</a></nav>
+
+  <h1>MiniMax M4 API 价格:每 1M token 成本</h1>
+  <p class="lead">MiniMax M4 通过 MiniMax API 的价格:每 1M 输入 tokens
+  <strong>¥5</strong>、每 1M 输出 tokens
+  <strong>¥20</strong>。2026-12-03 发布。2.74T 总参 / 66B 激活的 MoE 旗舰,原生多模态推理、1M 上下文,MSA2 稀疏注意力配合 SSD 卸载 KV 缓存。国内 ¥5/¥20、缓存读取 ¥0.3;国际渠道 $0.80/$3.10。
+  以下价格已于 2026-12-04 对照官方定价文档核实。</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">输入 / 1M tokens</div><div class="v">¥5</div></div>
+      <div class="stat"><div class="k">输出 / 1M tokens</div><div class="v">¥20</div></div>
+      <div class="stat"><div class="k">输出倍率</div><div class="v">3.9×</div></div>
+      <div class="stat"><div class="k">上下文窗口</div><div class="v">1M</div></div>
+    </div>
+    <p class="note">价格为<strong>中国大陆官方定价</strong>（人民币），取自厂商国内站。国际站美元价见 <a href="https://tools.ezaiops.com/models/minimax-m4.html">英文页</a>。</p>
+    
+
+    <table class="data">
+      <thead><tr><th>档位</th><th class="num">输入 / 1M</th><th class="num">输出 / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>标准价格</td><td class="num">¥5</td><td class="num">¥20</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>缓存输入</dt><dd>¥0.30</dd></dl>
+    <p class="note">在承诺预算之前,请务必到 MiniMax 官方价格页核实当前费率——厂商调价频繁,
+    长上下文或缓存折扣也可能不会体现在头条数字里。</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">MiniMax M4 快速成本计算器</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">输入 tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">输出 tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">单次请求(此用量)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 次此类请求</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">MiniMax M4 与邻近模型对比(按输入:输出 3:1 混合)</h2>
+    <table class="data">
+      <thead><tr><th>模型</th><th>提供商</th><th class="num">输入</th><th class="num">输出</th><th class="num">缓存输入</th><th>上下文</th></tr></thead>
+      <tbody><tr><td><a href="/zh/models/mistral-large-4.html">Mistral Large 4</a></td><td>Mistral</td><td class="num">$0.68</td><td class="num">$2.09</td><td class="num">$0.07</td><td>1M</td></tr><tr><td><a href="/zh/models/doubao-seed-2-0-pro.html">Doubao Seed 2.0 Pro</a></td><td>ByteDance</td><td class="num">¥3.20</td><td class="num">¥16</td><td class="num">¥0.64</td><td>256K</td></tr><tr style="background:var(--accent-soft)"><td><strong>MiniMax M4</strong></td><td>MiniMax</td><td class="num">¥5</td><td class="num">¥20</td><td class="num">¥0.30</td><td>1M</td></tr><tr><td><a href="/zh/models/step-5.html">Step 5</a></td><td>StepFun</td><td class="num">¥7</td><td class="num">¥20</td><td class="num">¥0.70</td><td>1M</td></tr><tr><td><a href="/zh/models/gemini-3-8-flash.html">Gemini 3.8 Flash</a></td><td>Google</td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$0.075</td><td>1.05M</td></tr></tbody>
+    </table>
+    <p class="note">完整的 56 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
+    而<a href="/zh/tools/token-counter.html">分词与成本计算器</a>可为你的真实 prompt 计价。</p>
+  </section>
+
+  <section class="prose">
+    <p class="note">以下正文与成本表中的金额按<strong>国际站美元费率</strong>推演；本页价格卡与计算器显示的是中国大陆人民币定价。</p>
+    <h2>价格与缓存读取率</h2><p>M4 在 MiniMax 国内站的输入为每 1M ¥5、输出 ¥20,缓存读取 ¥0.30——只有输入价的 6%。国际价目是 $0.80/$3.10,缓存读取 $0.05。一个 200K 输入加 20K 输出的 agent 请求,无缓存时 ¥1.40,前缀命中缓存后接近 ¥1.16。</p><p>这个差价才是这次发布最实用的部分。模型比 M3 大得多,但缓存读取率让长而重复的 agent 循环依然便宜;短的一次性请求付全额输入价,几乎享受不到架构带来的节省。</p><h2>2.74T 模型为什么能卖这个价</h2><p>M4 每个 token 只激活 2.74T 总参中的 66B。78 页技术报告称全部 68 层注意力采用 MSA2 稀疏机制,把每 token 的 KV 缓存降到上一代设计约四分之一;MFlashKV 则在模型计算时从 SSD 流式读取历史缓存。MiniMax 还表示强化学习算力投入约为预训练的 20%。</p><p>报告中的吞吐数字来自特定的昇腾与平头哥配置,是厂商测量而非通用基准。更站得住脚的解读是:让百万上下文变贵的通常是 KV 缓存,而不是裸参数量。权重虽已宣布但写作时尚未发布,自托管成本仍无从验证。</p>
+
+    <h2>常见问题</h2>
+    <details class="faq"><summary>MiniMax M4 每 1M token 多少钱?</summary>
+      <div class="faq-body">MiniMax 国内站每 1M 输入 ¥5、输出 ¥20,缓存读取 ¥0.30;国际渠道(含 OpenRouter)为 $0.80/$3.10,缓存读取 $0.05。这是两套独立价目,不是汇率换算。</div></details>
+    <details class="faq"><summary>M4 相比 M3 有什么变化?</summary>
+      <div class="faq-body">基座从 428B 总参 / 23B 激活扩大到 2.74T 总参 / 66B 激活,新增原生多模态推理与 1M 上下文。全部 68 层注意力改用 MSA2 稀疏机制,每层 token 的 KV 缓存降到原 MSA 的约四分之一,MFlashKV 还能把历史缓存卸载到 SSD。</div></details>
+    <details class="faq"><summary>M4 的权重能下载吗?</summary>
+      <div class="faq-body">目前还不能。MiniMax 表示会在数周内以开放权重许可发布;上线时只有付费 API 与编程订阅可用。在许可和文件真正出现前,请按 API 价格预算。</div></details>
+    <details class="faq"><summary>什么时候便宜档反而是更好的选择?</summary>
+      <div class="faq-body">2.74T MoE 的优势在高上下文 agent 循环,此时缓存读取价比头条输入价更重要。短而高频的分类任务仍应选 ¥1/¥4 的 M3.1 Flash。另外开放权重目前只是承诺,不能当作可落地的部署方案。</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>广告位</strong>
+  Google AdSense 占位——网站通过审批并有稳定流量后启用。
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>常用工具</h4>
+        <ul>
+          <li><a href="/zh/tools/token-counter.html">LLM 分词与成本计算器</a></li>
+          <li><a href="/zh/tools/json-formatter.html">JSON 工具</a></li>
+          <li><a href="/zh/tools/regex-tester.html">正则测试</a></li>
+          <li><a href="/zh/tools/cron-explainer.html">Cron 解释</a></li>
+          <li><a href="/zh/tools/encode-decode.html">Base64 / URL / 哈希</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模型价格</h4>
+        <ul>
+          <li><a href="/zh/models/index.html">全部模型</a></li>
+          <li><a href="/zh/models/gpt-6-astra.html">GPT-6 Astra 价格</a></li>
+          <li><a href="/zh/models/claude-fable-5-1.html">Claude Fable 5.1 价格</a></li>
+          <li><a href="/zh/models/gemini-4-argon.html">Gemini 4 Argon 价格</a></li>
+          <li><a href="/zh/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash 价格</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/">ezaiops.com</a></li>
+          <li><a href="/zh/about.html">关于</a></li>
+          <li><a href="/zh/contact.html">联系</a></li>
+          <li><a href="/zh/privacy.html">隐私政策</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; 你的输入不会离开浏览器</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "minimax-m4") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

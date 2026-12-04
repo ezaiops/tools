@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-zh-static="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Ergo API 价格(2026)——每 1M token 成本 | ezaiops tools</title>
+<meta name="description" content="Amazon Ergo 每 1M 输入 tokens $1、每 1M 输出 tokens $3。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="canonical" href="https://tools.ezaiops.com/zh/models/amazon-ergo.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/amazon-ergo.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/amazon-ergo.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/amazon-ergo.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amazon Ergo API 价格(2026)——每 1M token 成本 | ezaiops tools">
+<meta property="og:description" content="Amazon Ergo 每 1M 输入 tokens $1、每 1M 输出 tokens $3。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Amazon Ergo cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bedrock bills $1.00 per 1M input tokens, $3.00 per 1M output and $0.03 for cache reads. OpenRouter lists the same rates. The model ID is global.amazon.ergo-1.0 or us.amazon.ergo-1.0 depending on the BedrockGeo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Ergo really open weight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Amazon published MXFP4, MXFP8 and BF16 checkpoints on Hugging Face alongside a speculative-decoding draft model, Ergo-dspark. The weights are free to download; running a 1.1T MoE is a separate infrastructure question."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Ergo support a reasoning-effort setting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The model always reasons. Bedrock exposes a reasoning_effort field in some clients, but the model card describes fixed reasoning effort, so the parameter does not give you a cheap fast path for simple requests. Budget for thinking tokens on every call."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which API and region can I use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bedrock supports Responses, Chat Completions, Converse and InvokeModel with zero data retention and zero operator access. At launch the model is available in US Geo and cross-region Global profiles; check the Bedrock model catalogue for your region before designing around it."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/i18n.js?v=20261102a"></script><script src="/assets/i18n/common.js?v=20261102a"></script><meta property="og:locale" content="zh_CN"></head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><span class="logo">ez</span>ezaiops <small>工具</small></a>
+    <nav class="site-nav">
+      <a href="/zh/">工具</a>
+      <a href="/zh/models/index.html">模型价格</a>
+      <a href="https://ezaiops.com/" title="ezaiops.com — AI Agent 可观测性与 LLMOps 实战笔记（中文）">博客</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    <div class="lang-switch"><a href="/zh/models/amazon-ergo.html" hreflang="zh-CN" class="active" aria-current="page">中文</a><a href="/models/amazon-ergo.html?lang=en" hreflang="en">EN</a></div></nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/zh/">首页</a> / <a href="/zh/models/index.html">模型价格</a> / Amazon Ergo<a class="main-site-link" href="https://ezaiops.com/">ezaiops.com ↗</a></nav>
+
+  <h1>Amazon Ergo API 价格:每 1M token 成本</h1>
+  <p class="lead">Amazon Ergo 通过 Amazon API 的价格:每 1M 输入 tokens
+  <strong>$1</strong>、每 1M 输出 tokens
+  <strong>$3</strong>。2026-12-01 re:Invent 发布。亚马逊首个开放权重前沿模型:1.1T 总参 / 55B 激活 MoE,面向编程与长周期 agent。Bedrock 上 1M 上下文,每 1M 输入 $1、输出 $3、缓存读取 $0.03。
+  以下价格已于 2026-12-04 对照官方定价文档核实。</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">输入 / 1M tokens</div><div class="v">$1</div></div>
+      <div class="stat"><div class="k">输出 / 1M tokens</div><div class="v">$3</div></div>
+      <div class="stat"><div class="k">输出倍率</div><div class="v">3.0×</div></div>
+      <div class="stat"><div class="k">上下文窗口</div><div class="v">1M</div></div>
+    </div>
+    <p class="note">该模型在中国大陆没有官方 API，此处显示的是<strong>国际站美元定价</strong>，不是人民币换算。</p>
+    
+
+    <table class="data">
+      <thead><tr><th>档位</th><th class="num">输入 / 1M</th><th class="num">输出 / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>标准价格</td><td class="num">$1</td><td class="num">$3</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>缓存输入</dt><dd>$0.03</dd></dl>
+    <p class="note">在承诺预算之前,请务必到 Amazon 官方价格页核实当前费率——厂商调价频繁,
+    长上下文或缓存折扣也可能不会体现在头条数字里。</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Amazon Ergo 快速成本计算器</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">输入 tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">输出 tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">单次请求(此用量)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 次此类请求</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Amazon Ergo 与邻近模型对比(按输入:输出 3:1 混合)</h2>
+    <table class="data">
+      <thead><tr><th>模型</th><th>提供商</th><th class="num">输入</th><th class="num">输出</th><th class="num">缓存输入</th><th>上下文</th></tr></thead>
+      <tbody><tr><td><a href="/zh/models/step-5.html">Step 5</a></td><td>StepFun</td><td class="num">¥7</td><td class="num">¥20</td><td class="num">¥0.70</td><td>1M</td></tr><tr><td><a href="/zh/models/gemini-3-8-flash.html">Gemini 3.8 Flash</a></td><td>Google</td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$0.075</td><td>1.05M</td></tr><tr style="background:var(--accent-soft)"><td><strong>Amazon Ergo</strong></td><td>Amazon</td><td class="num">$1</td><td class="num">$3</td><td class="num">$0.03</td><td>1M</td></tr><tr><td><a href="/zh/models/grok-4-3.html">Grok 4.3</a></td><td>xAI</td><td class="num">$1.25</td><td class="num">$2.50</td><td class="num">—</td><td>—</td></tr><tr><td><a href="/zh/models/kimi-k2-7-code.html">Kimi K2.7 Code</a></td><td>Moonshot</td><td class="num">¥6.50</td><td class="num">¥27</td><td class="num">¥1.30</td><td>262K</td></tr></tbody>
+    </table>
+    <p class="note">完整的 56 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
+    而<a href="/zh/tools/token-counter.html">分词与成本计算器</a>可为你的真实 prompt 计价。</p>
+  </section>
+
+  <section class="prose">
+    
+    <h2>Ergo 在 Bedrock 上的成本</h2><p>Ergo 的牌价是每 1M 输入 $1、输出 $3、缓存读取 $0.03。一个 200K 输入加 10K 输出的编程 agent 请求按牌价 $0.23,若前缀大部分命中缓存则约 $0.17。这与同规模的闭源旗舰相比有竞争力,缓存读取率是长周期 agent 循环的主要杠杆。</p><p>模型始终推理,所以输出 token 里包含思考,即便任务很简单也不能关。API 没有推理强度开关,短分类或抽取任务的实际单任务成本可能远高于头条输出价所暗示的水平。</p><h2>开放权重不等于便宜推理</h2><p>Ergo 是 1.1T 总参、每 token 激活 55B 的 MoE。亚马逊放出了 MXFP4、MXFP8 与 BF16 三套权重和投机解码草稿模型,本地实验与定制部署因此有了路径;但这并不让单卡成为可行的宿主——延迟由激活参数决定,显存由完整权重决定。</p><p>因此实际选择是 Bedrock 托管的 $1/$3,还是只在数据驻留与可控性确有要求时才自托管。区域也是约束:上线时覆盖 US Geo 与 Global 跨区配置,接入前请先确认账号模型目录里有没有它。</p>
+
+    <h2>常见问题</h2>
+    <details class="faq"><summary>Amazon Ergo 每 1M token 多少钱?</summary>
+      <div class="faq-body">Bedrock 上每 1M 输入 $1、输出 $3,缓存读取 $0.03,OpenRouter 报价相同。模型 ID 按区域为 global.amazon.ergo-1.0 或 us.amazon.ergo-1.0。</div></details>
+    <details class="faq"><summary>Ergo 真的是开放权重吗?</summary>
+      <div class="faq-body">是的。亚马逊在 Hugging Face 放出了 MXFP4、MXFP8 与 BF16 三套权重,以及投机解码草稿模型 Ergo-dspark。权重免费下载,但 1.1T MoE 的部署成本是另一回事。</div></details>
+    <details class="faq"><summary>Ergo 支持调节推理强度吗?</summary>
+      <div class="faq-body">不支持。模型始终推理。部分客户端会暴露 reasoning_effort 字段,但模型卡写明是固定推理强度,调参并不能给出一个便宜的快速通道。每次请求都要为思考 token 付费。</div></details>
+    <details class="faq"><summary>能用哪些 API 和区域?</summary>
+      <div class="faq-body">Bedrock 支持 Responses、Chat Completions、Converse 与 InvokeModel,并提供零数据保留与零操作员访问。上线时覆盖 US Geo 与 Global 跨区配置;接入前请在 Bedrock 模型目录中确认自己账号所在区域。</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>广告位</strong>
+  Google AdSense 占位——网站通过审批并有稳定流量后启用。
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>常用工具</h4>
+        <ul>
+          <li><a href="/zh/tools/token-counter.html">LLM 分词与成本计算器</a></li>
+          <li><a href="/zh/tools/json-formatter.html">JSON 工具</a></li>
+          <li><a href="/zh/tools/regex-tester.html">正则测试</a></li>
+          <li><a href="/zh/tools/cron-explainer.html">Cron 解释</a></li>
+          <li><a href="/zh/tools/encode-decode.html">Base64 / URL / 哈希</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模型价格</h4>
+        <ul>
+          <li><a href="/zh/models/index.html">全部模型</a></li>
+          <li><a href="/zh/models/gpt-6-astra.html">GPT-6 Astra 价格</a></li>
+          <li><a href="/zh/models/claude-fable-5-1.html">Claude Fable 5.1 价格</a></li>
+          <li><a href="/zh/models/gemini-4-argon.html">Gemini 4 Argon 价格</a></li>
+          <li><a href="/zh/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash 价格</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/">ezaiops.com</a></li>
+          <li><a href="/zh/about.html">关于</a></li>
+          <li><a href="/zh/contact.html">联系</a></li>
+          <li><a href="/zh/privacy.html">隐私政策</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; 你的输入不会离开浏览器</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "amazon-ergo") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

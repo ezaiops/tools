@@ -1,5 +1,5 @@
 window.EZ_MODELS = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "models": [
     {
       "id": "gpt-6-2-astra",
@@ -342,18 +342,11 @@ window.EZ_MODELS = {
       "id": "gpt-5-6-sol",
       "name": "GPT-5.6 Sol",
       "provider": "OpenAI",
-      "input": 4.0,
-      "output": 20.0,
-      "cached_input": 0.4,
+      "input": 5.0,
+      "output": 30.0,
+      "cached_input": 0.5,
       "context": null,
-      "note": "Previous-generation flagship, superseded by GPT-6.2 Sol. Long-context requests above 272K tokens bill $8/$30 during the promotional period",
-      "price_change": {
-        "end": "2026-11-30",
-        "effective": "2026-12-01",
-        "input": 5.0,
-        "output": 30.0,
-        "cached_input": 0.5
-      }
+      "note": "Previous-generation flagship, superseded by GPT-6.2 Sol. From 2026-12-01 the API rate is $5/$30 per 1M with $0.50 cache reads"
     },
     {
       "id": "gpt-5-6-terra",
@@ -456,18 +449,11 @@ window.EZ_MODELS = {
       "rank": 3,
       "name": "Gemini 4 Argon",
       "provider": "Google",
-      "input": 2.0,
-      "output": 10.0,
-      "cached_input": 0.1,
+      "input": 4.0,
+      "output": 20.0,
+      "cached_input": 0.2,
       "context": "1.05M",
-      "note": "Flagship reasoning model, released October 2026. Introductory $2/$10 through 2026-11-30, then $4/$20; cache reads are $0.10 now and $0.20 after. Implicit caching only, so there is no cache-write fee",
-      "price_change": {
-        "end": "2026-11-30",
-        "effective": "2026-12-01",
-        "input": 4.0,
-        "output": 20.0,
-        "cached_input": 0.2
-      }
+      "note": "Flagship reasoning model, released October 2026. Introductory $2/$10 ended 2026-11-30; the standard rate is now $4/$20, with cache reads at $0.20. Implicit caching only, so there is no cache-write fee"
     },
     {
       "id": "gemini-3-1-pro",
@@ -1873,18 +1859,11 @@ window.EZ_MODELS = {
       "rank": 18,
       "name": "Gemini 4 Carbon",
       "provider": "Google",
-      "input": 2.0,
-      "output": 10.0,
-      "cached_input": 0.1,
+      "input": 4.0,
+      "output": 20.0,
+      "cached_input": 0.2,
       "context": "1.05M",
-      "price_change": {
-        "end": "2026-11-30",
-        "effective": "2026-12-01",
-        "input": 4.0,
-        "output": 20.0,
-        "cached_input": 0.2
-      },
-      "note": "Frontier reasoning model opened to all paid API developers on 2026-11-10. Priced identically to Gemini 4 Argon: $2/$10 introductory through 2026-11-30, then $4/$20. Implicit caching only; thinking tokens are billed",
+      "note": "Frontier reasoning model opened to all paid API developers on 2026-11-10. Priced identically to Gemini 4 Argon: introductory $2/$10 ended 2026-11-30, now $4/$20. Implicit caching only; thinking tokens are billed",
       "specs": {
         "Model ID": "gemini-4-carbon",
         "Context": "1,048,576 tokens"
@@ -1936,6 +1915,184 @@ window.EZ_MODELS = {
       "detail": {
         "verified": "2026-12-01"
       }
+    },
+    {
+      "id": "glm-5-4",
+      "rank": 15,
+      "name": "GLM-5.4",
+      "provider": "Z.AI",
+      "input": 1.4,
+      "output": 4.4,
+      "cached_input": 0.26,
+      "context": "1M",
+      "cny": {
+        "input": 8,
+        "output": 28,
+        "cached_input": 2
+      },
+      "note": "Standalone API opened 2026-12-02 at GLM-5.3 prices. Z.ai's first Loop Transformer flagship: 28 layers of the ~750B GLM-5 base run twice, with native vision/video input and a 1M context. Mainland CNY 8/28 with CNY 2 cache hits",
+      "specs": {
+        "Model ID": "glm-5.4",
+        "Architecture": "Loop Transformer (28 layers x 2, ~750B base)",
+        "Context": "1,048,576 tokens",
+        "Max output": "131,072 tokens",
+        "Input modalities": "Text, image, video, file",
+        "Open weights": "Promised, not yet published"
+      },
+      "detail": {
+        "verified": "2026-12-04",
+        "faq": [
+          {
+            "q": "How much does GLM-5.4 cost per 1M tokens?",
+            "a": "$1.40 per 1M input and $4.40 per 1M output on Z.ai, with cached input at $0.26 and cache storage currently free. Mainland BigModel bills CNY 8/28 with CNY 2 cache hits. Prices are identical to GLM-5.3."
+          },
+          {
+            "q": "What is a Loop Transformer and why does it matter here?",
+            "a": "Instead of adding parameters, GLM-5.4 runs the same 28 middle layers of its pretrained GLM-5 base twice. Per-token gates, a hybrid KV cache and reused sparse-attention indices keep the second pass stable and affordable at 1M context. Z.ai claims roughly 2T-3T-class intelligence from a ~750B model; that claim is still first-party."
+          },
+          {
+            "q": "What changed from GLM-5.3?",
+            "a": "Native vision, video and file inputs, the looped architecture, and a 1.5x weekly quota for GLM Coding Plan users. Token price, 1M context and 128K maximum output stayed the same. Open weights have been promised but not released."
+          },
+          {
+            "q": "Should I migrate from GLM-5.3?",
+            "a": "There is no token-price penalty, so new multimodal workloads have little reason to start on 5.3. For existing text-only integrations, wait for independent benchmarks: Z.ai has published 30B ablation gains but no flagship-versus-flagship scorecard, and names marathon-style overthinking as a known limitation."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What GLM-5.4 actually costs",
+            "paras": [
+              "GLM-5.4 launched on the standalone Z.ai API on 2026-12-02 at exactly the GLM-5.3 rate: $1.40 per 1M input, $4.40 per 1M output and $0.26 for cached input, with cache storage free for now. BigModel's mainland card is CNY 8/28 with CNY 2 cache hits. That price parity is the least ambiguous part of the release — existing integrations do not need to re-budget to try it.",
+              "The 1M context carries no separate long-context surcharge on Z.ai's card. A 500K-token prompt with 20K output costs about $0.79, then falls to roughly $0.16 if most of the input is a cache hit. GLM Coding Plan subscribers received the model earlier, on 2026-11-23, with 1.5 times the weekly quota of GLM-5.3."
+            ]
+          },
+          {
+            "h2": "Loops instead of parameters",
+            "paras": [
+              "Z.ai took its pretrained ~750B GLM-5 base and continued training it so that 28 middle layers run twice per forward pass. Per-token gates control how much each pass writes back, the second pass reuses the first pass's sparse KV selections plus a small sliding window, and attention indices are shared. The point is effective depth without a larger stored model, which is why the token price did not move.",
+              "Treat the capability claims as provisional. Z.ai's controlled 30B ablation showed gains on math and long-context evaluations, and its own demos cover video, 3D shaders and CAD. But no flagship benchmark table or open weights shipped with the API, and the company explicitly calls out marathon thinking — reasoning that runs far longer than the task needs. Measure output length and cost per completed task before routing production traffic."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "rank": 21,
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "input": 0.8,
+      "output": 3.1,
+      "cached_input": 0.05,
+      "context": "1M",
+      "cny": {
+        "input": 5,
+        "output": 20,
+        "cached_input": 0.3
+      },
+      "note": "Released 2026-12-03. 2.74T-total / 66B-active MoE flagship with native multimodal reasoning, 1M context, MSA2 sparse attention and SSD-offloaded KV cache. Mainland CNY 5/20 with CNY 0.30 cache reads; international $0.80/$3.10",
+      "specs": {
+        "Model ID": "MiniMax-M4",
+        "Parameters": "2.74T total / 66B active",
+        "Architecture": "Sparse MoE with MSA2 attention",
+        "Context": "1,000,000 tokens",
+        "Input modalities": "Text, image, video",
+        "Open weights": "Announced, not yet published"
+      },
+      "detail": {
+        "verified": "2026-12-04",
+        "faq": [
+          {
+            "q": "How much does MiniMax M4 cost per 1M tokens?",
+            "a": "MiniMax's mainland card lists CNY 5 per 1M input, CNY 20 per 1M output and CNY 0.30 for cache reads. International channels, including OpenRouter, list $0.80/$3.10 with $0.05 cache reads. These are separate regional rate cards, not a currency conversion."
+          },
+          {
+            "q": "What is new in M4 compared with M3?",
+            "a": "The base model grows from 428B total / 23B active to 2.74T total / 66B active, with native multimodal reasoning and a 1M context. All 68 attention layers use MSA2 sparse attention, which cuts the KV cache per token to roughly a quarter of MSA's, and MFlashKV can keep historical KV on SSD."
+          },
+          {
+            "q": "Are M4 weights available?",
+            "a": "Not yet. MiniMax has said it will release the model under an open-weight licence in the coming weeks; at launch the only ways in were the paid API and its coding subscription. Plan around the API price until a licence and files actually appear."
+          },
+          {
+            "q": "When is the cheap tier the wrong choice?",
+            "a": "A 2.74T MoE rewards long, high-context agent work, where the cache-read rate matters more than the headline input price. For short, high-volume classification, the M3.1 Flash tier at CNY 1/4 is still the better fit. Also note that open weights are a promise, not a deployment option today."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "The price and the cache rate",
+            "paras": [
+              "M4 costs CNY 5 per 1M input tokens and CNY 20 per 1M output on MiniMax's mainland platform, with cache reads at CNY 0.30 — six percent of the input rate. The international card is $0.80/$3.10 and $0.05 cache reads. A 200K-token agent prompt with 20K output is CNY 1.40 uncached; repeated calls against the same prefix fall toward CNY 1.16 once the prefix is cached.",
+              "That gap is the practical story of this release. The model is much larger than M3, but the cache-read rate keeps long, repetitive agent loops cheap. Short one-shot requests pay the full input rate and see few of the architectural savings."
+            ]
+          },
+          {
+            "h2": "Why a 2.74T model can serve at this price",
+            "paras": [
+              "M4 activates 66B parameters per token out of 2.74T total. Its 78-page technical report describes MSA2 sparse attention across all 68 layers, reducing per-token KV cache to about a quarter of the previous design, and MFlashKV, which streams historical cache from SSD while the model computes. MiniMax also reports putting reinforcement-learning compute at roughly 20 percent of pretraining.",
+              "The reported throughput numbers come from specific Ascend and Kunlun setups and are vendor measurements, not a general benchmark. The more defensible reading is architectural: the KV cache, not raw parameter count, is what usually makes million-token contexts expensive. Weights were announced but had not shipped at the time of writing, so self-hosting economics remain untested."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "amazon-ergo",
+      "rank": 22,
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "input": 1.0,
+      "output": 3.0,
+      "cached_input": 0.03,
+      "context": "1M",
+      "note": "Released 2026-12-01 at re:Invent. Amazon's first open-weight frontier model: 1.1T total / 55B active MoE built for coding and long-horizon agents. 1M context on Bedrock (global.amazon.ergo-1.0 / us.amazon.ergo-1.0) at $1/$3 per 1M with $0.03 cache reads",
+      "specs": {
+        "Model ID": "global.amazon.ergo-1.0",
+        "Parameters": "1.1T total / 55B active",
+        "Architecture": "Sparse MoE transformer",
+        "Context": "1,048,576 tokens",
+        "Open weights": "Yes, MXFP4 / MXFP8 / BF16",
+        "Reasoning effort": "Fixed (always reasons)"
+      },
+      "detail": {
+        "verified": "2026-12-04",
+        "faq": [
+          {
+            "q": "How much does Amazon Ergo cost per 1M tokens?",
+            "a": "Bedrock bills $1.00 per 1M input tokens, $3.00 per 1M output and $0.03 for cache reads. OpenRouter lists the same rates. The model ID is global.amazon.ergo-1.0 or us.amazon.ergo-1.0 depending on the BedrockGeo."
+          },
+          {
+            "q": "Is Ergo really open weight?",
+            "a": "Yes. Amazon published MXFP4, MXFP8 and BF16 checkpoints on Hugging Face alongside a speculative-decoding draft model, Ergo-dspark. The weights are free to download; running a 1.1T MoE is a separate infrastructure question."
+          },
+          {
+            "q": "Does Ergo support a reasoning-effort setting?",
+            "a": "No. The model always reasons. Bedrock exposes a reasoning_effort field in some clients, but the model card describes fixed reasoning effort, so the parameter does not give you a cheap fast path for simple requests. Budget for thinking tokens on every call."
+          },
+          {
+            "q": "Which API and region can I use?",
+            "a": "Bedrock supports Responses, Chat Completions, Converse and InvokeModel with zero data retention and zero operator access. At launch the model is available in US Geo and cross-region Global profiles; check the Bedrock model catalogue for your region before designing around it."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Ergo costs on Bedrock",
+            "paras": [
+              "Ergo lists at $1 per 1M input, $3 per 1M output and $0.03 for cache reads on Bedrock. A 200K-token code-agent prompt with 10K output costs $0.23 at list price, or $0.17 if most of the prefix is served from cache. That is competitive with similarly sized closed flagships, and the cache rate is the main lever for long-running agent loops.",
+              "The model always reasons, so output token counts include thinking even on simple requests. There is no reasoning-effort switch to turn that off in the API. For short classification or extraction tasks, the effective cost per completed task can be well above what the headline output rate suggests."
+            ]
+          },
+          {
+            "h2": "Open weights are not the same as cheap inference",
+            "paras": [
+              "Ergo is a 1.1T-total, 55B-active MoE. Amazon released MXFP4, MXFP8 and BF16 weights plus a draft model, which makes local experimentation possible and gives teams a path to custom deployment. It does not make a single GPU a viable host: the active parameter count is what shapes latency, while the full checkpoint is what shapes memory.",
+              "The practical choice is therefore between Bedrock's managed $1/$3 rate and self-hosting only where data residency or control justifies the hardware. Region availability is another constraint — the launch covered US Geo and Global cross-region profiles. Check your account's model catalogue before committing a workflow to it."
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -1954,6 +2111,7 @@ window.EZ_MODELS = {
     "https://openrouter.ai/api/v1/models",
     "https://hunyuan.tencent.com/research/hy4",
     "https://hunyuan.tencent.com/research/hy4-flash",
-    "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model"
+    "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model",
+    "https://aws.amazon.com/bedrock/pricing/"
   ]
 };

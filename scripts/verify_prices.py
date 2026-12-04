@@ -19,6 +19,8 @@ FEED = "https://openrouter.ai/api/v1/models"
 
 # Our slug -> OpenRouter slug, for models whose naming differs.
 ALIASES = {
+    "gpt-6-2-astra": "openai/gpt-6.2-astra",
+    "gpt-6-2-sol": "openai/gpt-6.2-sol",
     "gpt-6-1-sol": "openai/gpt-6.1-sol",
     "gpt-5-6-sol": "openai/gpt-5.6-sol",
     "gpt-5-6-terra": "openai/gpt-5.6-terra",
@@ -36,11 +38,13 @@ ALIASES = {
     "grok-4-3": "x-ai/grok-4.3",
     "deepseek-v4-1-flash": "deepseek/deepseek-v4.1-flash",
     "deepseek-v4-pro": "deepseek/deepseek-v4-pro",
+    "glm-5-4": "z-ai/glm-5.4",
     "glm-5-3": "z-ai/glm-5.3",
     "glm-5-3-flash": "z-ai/glm-5.3-flash",
     "glm-5-3-flashx": "z-ai/glm-5.3-flashx",
     "kimi-k3": "moonshotai/kimi-k3",
     "kimi-k2-7-code": "moonshotai/kimi-k2.7-code",
+    "minimax-m4": "minimax/minimax-m4",
     "minimax-m3": "minimax/minimax-m3",
     "mimo-v2-6-pro": "xiaomi/mimo-v2.6-pro",
     "mimo-v2-6-flash": "xiaomi/mimo-v2.6-flash",
@@ -49,6 +53,7 @@ ALIASES = {
     "mistral-medium-3-5": "mistralai/mistral-medium-3-5",
     "mistral-small-4": "mistralai/mistral-small-4",
     "step-5": "stepfun/step-5",
+    "amazon-ergo": "amazon/ergo-1.0",
 }
 
 # Tolerances: cents per 1M tokens. Outputs move in coarser steps than inputs.

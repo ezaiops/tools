@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-zh-static="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLM-5.4 API 价格(2026)——每 1M token 成本 | ezaiops tools</title>
+<meta name="description" content="GLM-5.4 每 1M 输入 tokens ¥8、每 1M 输出 tokens ¥28。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="canonical" href="https://tools.ezaiops.com/zh/models/glm-5-4.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/glm-5-4.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/glm-5-4.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/glm-5-4.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="GLM-5.4 API 价格(2026)——每 1M token 成本 | ezaiops tools">
+<meta property="og:description" content="GLM-5.4 每 1M 输入 tokens ¥8、每 1M 输出 tokens ¥28。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does GLM-5.4 cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$1.40 per 1M input and $4.40 per 1M output on Z.ai, with cached input at $0.26 and cache storage currently free. Mainland BigModel bills CNY 8/28 with CNY 2 cache hits. Prices are identical to GLM-5.3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Loop Transformer and why does it matter here?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instead of adding parameters, GLM-5.4 runs the same 28 middle layers of its pretrained GLM-5 base twice. Per-token gates, a hybrid KV cache and reused sparse-attention indices keep the second pass stable and affordable at 1M context. Z.ai claims roughly 2T-3T-class intelligence from a ~750B model; that claim is still first-party."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What changed from GLM-5.3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Native vision, video and file inputs, the looped architecture, and a 1.5x weekly quota for GLM Coding Plan users. Token price, 1M context and 128K maximum output stayed the same. Open weights have been promised but not released."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I migrate from GLM-5.3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no token-price penalty, so new multimodal workloads have little reason to start on 5.3. For existing text-only integrations, wait for independent benchmarks: Z.ai has published 30B ablation gains but no flagship-versus-flagship scorecard, and names marathon-style overthinking as a known limitation."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/i18n.js?v=20261102a"></script><script src="/assets/i18n/common.js?v=20261102a"></script><meta property="og:locale" content="zh_CN"></head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><span class="logo">ez</span>ezaiops <small>工具</small></a>
+    <nav class="site-nav">
+      <a href="/zh/">工具</a>
+      <a href="/zh/models/index.html">模型价格</a>
+      <a href="https://ezaiops.com/" title="ezaiops.com — AI Agent 可观测性与 LLMOps 实战笔记（中文）">博客</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    <div class="lang-switch"><a href="/zh/models/glm-5-4.html" hreflang="zh-CN" class="active" aria-current="page">中文</a><a href="/models/glm-5-4.html?lang=en" hreflang="en">EN</a></div></nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/zh/">首页</a> / <a href="/zh/models/index.html">模型价格</a> / GLM-5.4<a class="main-site-link" href="https://ezaiops.com/">ezaiops.com ↗</a></nav>
+
+  <h1>GLM-5.4 API 价格:每 1M token 成本</h1>
+  <p class="lead">GLM-5.4 通过 Z.AI API 的价格:每 1M 输入 tokens
+  <strong>¥8</strong>、每 1M 输出 tokens
+  <strong>¥28</strong>。2026-12-02 独立 API 上线,价格与 GLM-5.3 相同。Z.ai 首个 Loop Transformer 旗舰:约 750B 基座中的 28 层运行两次,原生支持视觉/视频输入,1M 上下文。国内 ¥8/¥28、缓存命中 ¥2。
+  以下价格已于 2026-12-04 对照官方定价文档核实。</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">输入 / 1M tokens</div><div class="v">¥8</div></div>
+      <div class="stat"><div class="k">输出 / 1M tokens</div><div class="v">¥28</div></div>
+      <div class="stat"><div class="k">输出倍率</div><div class="v">3.1×</div></div>
+      <div class="stat"><div class="k">上下文窗口</div><div class="v">1M</div></div>
+    </div>
+    <p class="note">价格为<strong>中国大陆官方定价</strong>（人民币），取自厂商国内站。国际站美元价见 <a href="https://tools.ezaiops.com/models/glm-5-4.html">英文页</a>。</p>
+    
+
+    <table class="data">
+      <thead><tr><th>档位</th><th class="num">输入 / 1M</th><th class="num">输出 / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>标准价格</td><td class="num">¥8</td><td class="num">¥28</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>缓存输入</dt><dd>¥2</dd></dl>
+    <p class="note">在承诺预算之前,请务必到 Z.AI 官方价格页核实当前费率——厂商调价频繁,
+    长上下文或缓存折扣也可能不会体现在头条数字里。</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">GLM-5.4 快速成本计算器</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">输入 tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">输出 tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">单次请求(此用量)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 次此类请求</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">GLM-5.4 与邻近模型对比(按输入:输出 3:1 混合)</h2>
+    <table class="data">
+      <thead><tr><th>模型</th><th>提供商</th><th class="num">输入</th><th class="num">输出</th><th class="num">缓存输入</th><th>上下文</th></tr></thead>
+      <tbody><tr><td><a href="/zh/models/claude-haiku-4-5.html">Claude Haiku 4.5</a></td><td>Anthropic</td><td class="num">$1</td><td class="num">$5</td><td class="num">$0.10</td><td>200K</td></tr><tr><td><a href="/zh/models/glm-5-3.html">GLM-5.3</a></td><td>Z.AI</td><td class="num">¥8</td><td class="num">¥28</td><td class="num">¥2</td><td>1M</td></tr><tr style="background:var(--accent-soft)"><td><strong>GLM-5.4</strong></td><td>Z.AI</td><td class="num">¥8</td><td class="num">¥28</td><td class="num">¥2</td><td>1M</td></tr><tr><td><a href="/zh/models/qwen4-max.html">Qwen4 Max</a></td><td>Alibaba</td><td class="num">¥10</td><td class="num">¥30</td><td class="num">¥0.50</td><td>1M</td></tr><tr><td><a href="/zh/models/qwen3-8-max.html">Qwen3.8 Max</a></td><td>Alibaba</td><td class="num">¥12</td><td class="num">¥36</td><td class="num">¥1.50</td><td>1M</td></tr></tbody>
+    </table>
+    <p class="note">完整的 56 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
+    而<a href="/zh/tools/token-counter.html">分词与成本计算器</a>可为你的真实 prompt 计价。</p>
+  </section>
+
+  <section class="prose">
+    <p class="note">以下正文与成本表中的金额按<strong>国际站美元费率</strong>推演；本页价格卡与计算器显示的是中国大陆人民币定价。</p>
+    <h2>GLM-5.4 的实际成本</h2><p>GLM-5.4 于 2026-12-02 在 Z.ai 独立上线,价格与 GLM-5.3 分毫不差:每 1M 输入 $1.40、输出 $4.40、缓存输入 $0.26,缓存存储目前免费;国内 BigModel 为 ¥8/¥28,缓存命中 ¥2。涨价缺席是这次发布里最没有歧义的部分——现有接入不用重新做预算就能试用。</p><p>1M 上下文在 Z.ai 价目上没有单独的长上下文加价。一个 500K 输入加 20K 输出的请求约 $0.79,若大部分输入命中缓存则降到约 $0.16。GLM Coding Plan 用户更早于 2026-11-23 拿到模型,周额度是 GLM-5.3 的 1.5 倍。</p><h2>用循环换参数</h2><p>Z.ai 把预训练好的约 750B GLM-5 基座继续训练,让中间 28 层在每次前向中运行两遍。逐 token 门控决定每一遍写回多少,第二遍复用第一遍的稀疏 KV 选择并只加一个小滑窗,注意力索引也共享。意义在于用更深的有效网络换取能力,而不是把存储权重做大,所以 token 价格没有动。</p><p>能力声称仍应视为待验证。官方的 30B 对照实验在数学与长上下文评测上有提升,演示覆盖视频、3D 着色器与 CAD;但 API 上线时既没有旗舰榜单也没有开放权重,并且公司自己点名了马拉松式思考——推理长度远超任务所需。上线生产流量前,先量一下输出长度和每个已完成任务的实际成本。</p>
+
+    <h2>常见问题</h2>
+    <details class="faq"><summary>GLM-5.4 每 1M token 多少钱?</summary>
+      <div class="faq-body">Z.ai 国际站每 1M 输入 $1.40、输出 $4.40,缓存输入 $0.26,缓存存储目前免费;国内 BigModel 按 ¥8/¥28 计费,缓存命中 ¥2。价格与 GLM-5.3 完全相同。</div></details>
+    <details class="faq"><summary>Loop Transformer 是什么,为什么重要?</summary>
+      <div class="faq-body">GLM-5.4 没有继续堆参数,而是把预训练好的约 750B GLM-5 基座中间 28 层在同一个前向里跑两遍。逐 token 门控、混合 KV 缓存与稀疏注意力索引复用,让第二遍在 1M 上下文下仍然稳定可控。Z.ai 声称达到 2T–3T 参数模型的智能水平,但目前仍只是厂商口径。</div></details>
+    <details class="faq"><summary>相比 GLM-5.3 改了什么?</summary>
+      <div class="faq-body">新增原生图像、视频与文件输入,换成循环架构,GLM Coding Plan 周额度提升到 1.5 倍。token 价格、1M 上下文与 128K 最大输出都没变。开放权重已承诺但尚未发布。</div></details>
+    <details class="faq"><summary>应该从 GLM-5.3 迁过来吗?</summary>
+      <div class="faq-body">token 单价没有上涨,新的多模态负载没有理由再从 5.3 起步。已有的纯文本接入建议等独立榜单:官方只放了 30B 对照实验,没有旗舰对旗舰的成绩,并且明确承认存在思考过长的马拉松式推理。</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>广告位</strong>
+  Google AdSense 占位——网站通过审批并有稳定流量后启用。
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>常用工具</h4>
+        <ul>
+          <li><a href="/zh/tools/token-counter.html">LLM 分词与成本计算器</a></li>
+          <li><a href="/zh/tools/json-formatter.html">JSON 工具</a></li>
+          <li><a href="/zh/tools/regex-tester.html">正则测试</a></li>
+          <li><a href="/zh/tools/cron-explainer.html">Cron 解释</a></li>
+          <li><a href="/zh/tools/encode-decode.html">Base64 / URL / 哈希</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模型价格</h4>
+        <ul>
+          <li><a href="/zh/models/index.html">全部模型</a></li>
+          <li><a href="/zh/models/gpt-6-astra.html">GPT-6 Astra 价格</a></li>
+          <li><a href="/zh/models/claude-fable-5-1.html">Claude Fable 5.1 价格</a></li>
+          <li><a href="/zh/models/gemini-4-argon.html">Gemini 4 Argon 价格</a></li>
+          <li><a href="/zh/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash 价格</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/">ezaiops.com</a></li>
+          <li><a href="/zh/about.html">关于</a></li>
+          <li><a href="/zh/contact.html">联系</a></li>
+          <li><a href="/zh/privacy.html">隐私政策</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; 你的输入不会离开浏览器</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "glm-5-4") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

@@ -977,10 +977,10 @@ console.log("\n== models: October 2026 release wave ==");
 {
   const argon = await load("models/gemini-4-argon.html");
   const aText = argon.doc.body.textContent;
-  check("argon shows $2 in / $10 out", /\$2\b/.test(aText) && /\$10\b/.test(aText));
-  check("argon notes the promo end date", /2026-11-30/.test(aText));
+  check("argon shows $4 in / $20 out", /\$4\b/.test(aText) && /\$20\b/.test(aText));
+  check("argon marks the intro rate as ended", /Introductory \$2\/\$10 ended 2026-11-30/.test(aText));
   check("argon flat-rate FAQ (no tier)", /flat per-token rate/.test(aText));
-  check("argon cache read rate published", /\$0\.10/.test(aText));
+  check("argon cache read rate published", /\$0\.20/.test(aText));
   check("no dangling cache price when caching has no rate", !/billed at —/.test(aText), aText.match(/billed at [^.]*\./)?.[0]);
 
   const haiku = await load("models/claude-haiku-5-5.html");
