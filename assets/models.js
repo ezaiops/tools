@@ -1,5 +1,5 @@
 window.EZ_MODELS = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "models": [
     {
       "id": "gpt-6-2-astra",
@@ -2089,6 +2089,68 @@ window.EZ_MODELS = {
             "paras": [
               "Ergo is a 1.1T-total, 55B-active MoE. Amazon released MXFP4, MXFP8 and BF16 weights plus a draft model, which makes local experimentation possible and gives teams a path to custom deployment. It does not make a single GPU a viable host: the active parameter count is what shapes latency, while the full checkpoint is what shapes memory.",
               "The practical choice is therefore between Bedrock's managed $1/$3 rate and self-hosting only where data residency or control justifies the hardware. Region availability is another constraint — the launch covered US Geo and Global cross-region profiles. Check your account's model catalogue before committing a workflow to it."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "rank": 23,
+      "name": "Qwen4-35B-A3B",
+      "provider": "Alibaba",
+      "input": 0.06,
+      "output": 0.36,
+      "cached_input": 0.003,
+      "context": "1M",
+      "cny": {
+        "input": 0.4,
+        "output": 2.4,
+        "cached_input": 0.02
+      },
+      "note": "Released 2026-12-04. First open-weight Qwen4 model (Apache 2.0): 35B total / ~3B active MoE, native multimodal and a 1M context. International $0.06/$0.36 with $0.003 cache reads; mainland CNY 0.4/2.4 with CNY 0.02 cache hits",
+      "specs": {
+        "Model ID": "qwen4-35b-a3b",
+        "Parameters": "35B total / ~3B active",
+        "Architecture": "Sparse MoE, Qwen4 architecture",
+        "Context": "1,048,576 tokens",
+        "Max output": "256K (thinking) / 128K (standard)",
+        "Input modalities": "Text, image, video",
+        "Open weights": "Yes, Apache 2.0"
+      },
+      "detail": {
+        "verified": "2026-12-08",
+        "faq": [
+          {
+            "q": "How much does Qwen4-35B-A3B cost per 1M tokens?",
+            "a": "International channels including OpenRouter bill $0.06 per 1M input, $0.36 per 1M output and $0.003 for cache reads. Mainland Model Studio lists CNY 0.4/2.4 with CNY 0.02 cache hits (international deployment CNY 0.438/2.625). Batch calls are half price."
+          },
+          {
+            "q": "What architecture does Qwen4-35B-A3B use?",
+            "a": "It is a sparse MoE built on the same Qwen4 architecture as the closed flagship: 35B total parameters with roughly 3B active per token, native text, image and video input, and a 1,048,576-token context. Thinking mode allows up to 256K output and 983K input; standard mode allows 128K output and 991K input."
+          },
+          {
+            "q": "Are the weights really open?",
+            "a": "Yes. Alibaba published the weights on Hugging Face and ModelScope under Apache 2.0 on 2026-12-04 — the first open-weight Qwen4 model. A quantized build is small enough for a single GPU, though the full repository includes a large N-gram lookup table."
+          },
+          {
+            "q": "When should I pick this instead of Qwen4 Max?",
+            "a": "For high-volume, long-context and on-premise work where 3B active parameters and a $0.06 input rate matter more than the last few points of reasoning quality. Qwen4 Max is the closed 2.4T flagship and remains the choice for the hardest tasks. Alibaba says this model beat Qwen3.8-27B on 10 of 12 core benchmarks, but that is a vendor result."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Qwen4-35B-A3B actually costs",
+            "paras": [
+              "OpenRouter and other international channels list $0.06 per 1M input, $0.36 per 1M output and $0.003 for cache reads. Mainland Model Studio lists CNY 0.4/2.4 with cache hits at CNY 0.02; the international deployment card is CNY 0.438/2.625. Batch calls are billed at half price. These are separate regional cards, not a currency conversion.",
+              "A 500K-token prompt with 20K output costs about $0.037 uncached. If 450K of that prompt is a cache hit, the same call costs about $0.012 — the cache rate is one twentieth of the input rate, which is what makes long shared prefixes worth engineering for. Run the same numbers in CNY on the Chinese page if you bill on the mainland card."
+            ]
+          },
+          {
+            "h2": "A small active footprint with the full Qwen4 context",
+            "paras": [
+              "Qwen4-35B-A3B is the first open-weight member of the Qwen4 family and shares its architecture with the closed 2.4T-parameter Qwen4 Max. It routes through roughly 3B active parameters per token out of 35B total, accepts text, images and video, and carries the full 1,048,576-token context. Thinking mode permits 256K output with up to 983K input; standard mode caps output at 128K.",
+              "Alibaba released the weights under Apache 2.0 on 2026-12-04, and the report says it beat Qwen3.8-27B on 10 of 12 core benchmarks while costing less to serve than much larger closed models. Treat those as vendor claims until independent results land. Also note that the downloadable repository is far larger than 35B parameters alone — it includes a 10B-entry N-gram lookup table — so a quantized build is the realistic single-GPU path."
             ]
           }
         ]

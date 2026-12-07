@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-zh-static="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4-35B-A3B API 价格(2026)——每 1M token 成本 | ezaiops tools</title>
+<meta name="description" content="Qwen4-35B-A3B 每 1M 输入 tokens ¥0.40、每 1M 输出 tokens ¥2.40。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="canonical" href="https://tools.ezaiops.com/zh/models/qwen4-35b-a3b.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/qwen4-35b-a3b.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/qwen4-35b-a3b.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/qwen4-35b-a3b.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Qwen4-35B-A3B API 价格(2026)——每 1M token 成本 | ezaiops tools">
+<meta property="og:description" content="Qwen4-35B-A3B 每 1M 输入 tokens ¥0.40、每 1M 输出 tokens ¥2.40。包含上下文窗口、缓存费率、快速成本计算器与邻近模型对比。">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Qwen4-35B-A3B cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "International channels including OpenRouter bill $0.06 per 1M input, $0.36 per 1M output and $0.003 for cache reads. Mainland Model Studio lists CNY 0.4/2.4 with CNY 0.02 cache hits (international deployment CNY 0.438/2.625). Batch calls are half price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What architecture does Qwen4-35B-A3B use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a sparse MoE built on the same Qwen4 architecture as the closed flagship: 35B total parameters with roughly 3B active per token, native text, image and video input, and a 1,048,576-token context. Thinking mode allows up to 256K output and 983K input; standard mode allows 128K output and 991K input."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the weights really open?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Alibaba published the weights on Hugging Face and ModelScope under Apache 2.0 on 2026-12-04 — the first open-weight Qwen4 model. A quantized build is small enough for a single GPU, though the full repository includes a large N-gram lookup table."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I pick this instead of Qwen4 Max?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For high-volume, long-context and on-premise work where 3B active parameters and a $0.06 input rate matter more than the last few points of reasoning quality. Qwen4 Max is the closed 2.4T flagship and remains the choice for the hardest tasks. Alibaba says this model beat Qwen3.8-27B on 10 of 12 core benchmarks, but that is a vendor result."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/assets/i18n.js?v=20261102a"></script><script src="/assets/i18n/common.js?v=20261102a"></script><meta property="og:locale" content="zh_CN"></head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><span class="logo">ez</span>ezaiops <small>工具</small></a>
+    <nav class="site-nav">
+      <a href="/zh/">工具</a>
+      <a href="/zh/models/index.html">模型价格</a>
+      <a href="https://ezaiops.com/" title="ezaiops.com — AI Agent 可观测性与 LLMOps 实战笔记（中文）">博客</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    <div class="lang-switch"><a href="/zh/models/qwen4-35b-a3b.html" hreflang="zh-CN" class="active" aria-current="page">中文</a><a href="/models/qwen4-35b-a3b.html?lang=en" hreflang="en">EN</a></div></nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/zh/">首页</a> / <a href="/zh/models/index.html">模型价格</a> / Qwen4-35B-A3B<a class="main-site-link" href="https://ezaiops.com/">ezaiops.com ↗</a></nav>
+
+  <h1>Qwen4-35B-A3B API 价格:每 1M token 成本</h1>
+  <p class="lead">Qwen4-35B-A3B 通过 Alibaba API 的价格:每 1M 输入 tokens
+  <strong>¥0.40</strong>、每 1M 输出 tokens
+  <strong>¥2.40</strong>。2026-12-04 发布。Qwen4 首个开放权重模型(Apache 2.0):35B 总参 / 约 3B 激活的 MoE,原生多模态、1M 上下文。国际 $0.06/$0.36、缓存读取 $0.003;国内 ¥0.4/¥2.4、缓存命中 ¥0.02。
+  以下价格已于 2026-12-08 对照官方定价文档核实。</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">输入 / 1M tokens</div><div class="v">¥0.40</div></div>
+      <div class="stat"><div class="k">输出 / 1M tokens</div><div class="v">¥2.40</div></div>
+      <div class="stat"><div class="k">输出倍率</div><div class="v">6.0×</div></div>
+      <div class="stat"><div class="k">上下文窗口</div><div class="v">1M</div></div>
+    </div>
+    <p class="note">价格为<strong>中国大陆官方定价</strong>（人民币），取自厂商国内站。国际站美元价见 <a href="https://tools.ezaiops.com/models/qwen4-35b-a3b.html">英文页</a>。</p>
+    
+
+    <table class="data">
+      <thead><tr><th>档位</th><th class="num">输入 / 1M</th><th class="num">输出 / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>标准价格</td><td class="num">¥0.40</td><td class="num">¥2.40</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>缓存输入</dt><dd>¥0.02</dd></dl>
+    <p class="note">在承诺预算之前,请务必到 Alibaba 官方价格页核实当前费率——厂商调价频繁,
+    长上下文或缓存折扣也可能不会体现在头条数字里。</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Qwen4-35B-A3B 快速成本计算器</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">输入 tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">输出 tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">单次请求(此用量)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 次此类请求</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Qwen4-35B-A3B 与邻近模型对比(按输入:输出 3:1 混合)</h2>
+    <table class="data">
+      <thead><tr><th>模型</th><th>提供商</th><th class="num">输入</th><th class="num">输出</th><th class="num">缓存输入</th><th>上下文</th></tr></thead>
+      <tbody><tr><td><a href="/zh/models/hunyuan-hy4-flash.html">Hunyuan Hy4 Flash</a></td><td>Tencent</td><td class="num">¥0.50</td><td class="num">¥2</td><td class="num">¥0.02</td><td>1M</td></tr><tr style="background:var(--accent-soft)"><td><strong>Qwen4-35B-A3B</strong></td><td>Alibaba</td><td class="num">¥0.40</td><td class="num">¥2.40</td><td class="num">¥0.02</td><td>1M</td></tr><tr><td><a href="/zh/models/mimo-v2-6-flash.html">MiMo V2.6 Flash</a></td><td>Xiaomi</td><td class="num">¥1</td><td class="num">¥2</td><td class="num">¥0.02</td><td>1M</td></tr><tr><td><a href="/zh/models/doubao-seed-2-0-mini.html">Doubao Seed 2.0 Mini</a></td><td>ByteDance</td><td class="num">¥0.20</td><td class="num">¥2</td><td class="num">¥0.04</td><td>256K</td></tr><tr><td><a href="/zh/models/qwen3-8-flash.html">Qwen3.8 Flash</a></td><td>Alibaba</td><td class="num">¥0.80</td><td class="num">¥2.70</td><td class="num">$0.014</td><td>1M</td></tr></tbody>
+    </table>
+    <p class="note">完整的 57 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
+    而<a href="/zh/tools/token-counter.html">分词与成本计算器</a>可为你的真实 prompt 计价。</p>
+  </section>
+
+  <section class="prose">
+    <p class="note">以下正文与成本表中的金额按<strong>国际站美元费率</strong>推演；本页价格卡与计算器显示的是中国大陆人民币定价。</p>
+    <h2>Qwen4-35B-A3B 的实际成本</h2><p>OpenRouter 等国际渠道报价为每 1M 输入 $0.06、输出 $0.36、缓存读取 $0.003;国内百炼为 ¥0.4/¥2.4、缓存命中 ¥0.02,国际部署档为 ¥0.438/¥2.625。Batch 调用按半价计费。这些是各区域独立价目,不是汇率换算。</p><p>一个 500K 输入加 20K 输出的请求,无缓存约 $0.037;若其中 450K 命中缓存,则约 $0.012——缓存读取率只有输入价的二十分之一,长共享前缀值得专门设计。国内计费请按中文页的人民币价重算。</p><h2>小激活量,完整 Qwen4 上下文</h2><p>Qwen4-35B-A3B 是 Qwen4 家族首个开放权重成员,与闭源的 2.4T 参数 Qwen4 Max 共享架构。每 token 只路由约 3B 激活参数(总计 35B),支持文本、图像与视频输入,并保留完整的 1,048,576 token 上下文。思考模式允许 256K 输出与最多 983K 输入,普通模式输出上限 128K。</p><p>阿里在 2026-12-04 以 Apache 2.0 放出权重,技术报告称它在 12 项核心基准中有 10 项超过 Qwen3.8-27B,服务成本低于许多更大的闭源模型。独立结果出来前,这些仍是厂商口径。另需注意下载仓库远大于 35B 参数本身——它还包含一张 100 亿条目的 N-gram 查表——单卡部署现实路径是量化版。</p>
+
+    <h2>常见问题</h2>
+    <details class="faq"><summary>Qwen4-35B-A3B 每 1M token 多少钱?</summary>
+      <div class="faq-body">国际渠道(含 OpenRouter)每 1M 输入 $0.06、输出 $0.36、缓存读取 $0.003;国内百炼 ¥0.4/¥2.4、缓存命中 ¥0.02(国际部署 ¥0.438/¥2.625)。Batch 调用半价。</div></details>
+    <details class="faq"><summary>它的架构是什么?</summary>
+      <div class="faq-body">与闭源旗舰 Qwen4 Max 同架构的稀疏 MoE:35B 总参、每 token 约 3B 激活,原生支持文本、图像与视频输入,1,048,576 token 上下文。思考模式最大输出 256K、输入 983K;普通模式输出 128K、输入 991K。</div></details>
+    <details class="faq"><summary>权重真的开放吗?</summary>
+      <div class="faq-body">是的。阿里于 2026-12-04 在 Hugging Face 与 ModelScope 以 Apache 2.0 发布权重,是首个开放权重的 Qwen4 模型。量化版可跑单卡,但完整仓库含一张很大的 N-gram 查表。</div></details>
+    <details class="faq"><summary>什么时候该选它而不是 Qwen4 Max?</summary>
+      <div class="faq-body">高并发、长上下文与私有化部署——3B 激活与 $0.06 输入价比最后几分推理能力更重要时。最难的任务仍交给闭源 2.4T 旗舰 Qwen4 Max。官方称该模型在 12 项核心基准中有 10 项超过 Qwen3.8-27B,但这仍是厂商口径。</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>广告位</strong>
+  Google AdSense 占位——网站通过审批并有稳定流量后启用。
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>常用工具</h4>
+        <ul>
+          <li><a href="/zh/tools/token-counter.html">LLM 分词与成本计算器</a></li>
+          <li><a href="/zh/tools/json-formatter.html">JSON 工具</a></li>
+          <li><a href="/zh/tools/regex-tester.html">正则测试</a></li>
+          <li><a href="/zh/tools/cron-explainer.html">Cron 解释</a></li>
+          <li><a href="/zh/tools/encode-decode.html">Base64 / URL / 哈希</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模型价格</h4>
+        <ul>
+          <li><a href="/zh/models/index.html">全部模型</a></li>
+          <li><a href="/zh/models/gpt-6-astra.html">GPT-6 Astra 价格</a></li>
+          <li><a href="/zh/models/claude-fable-5-1.html">Claude Fable 5.1 价格</a></li>
+          <li><a href="/zh/models/gemini-4-argon.html">Gemini 4 Argon 价格</a></li>
+          <li><a href="/zh/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash 价格</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/">ezaiops.com</a></li>
+          <li><a href="/zh/about.html">关于</a></li>
+          <li><a href="/zh/contact.html">联系</a></li>
+          <li><a href="/zh/privacy.html">隐私政策</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; 你的输入不会离开浏览器</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "qwen4-35b-a3b") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

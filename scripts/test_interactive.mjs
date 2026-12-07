@@ -145,7 +145,7 @@ console.log("\n== token-counter.html ==");
   check("per-1k cost $", /^\$/.test($("#tc-cost-1k", doc).textContent));
   const rows = $$(doc, "#tc-compare-body tr");
   check("compare table has 8 rows", rows.length === 8, String(rows.length));
-  check("compare sorted asc", /Hunyuan Hy4 Flash|GPT-6 Luna/.test(rows[0].textContent), rows[0].textContent.slice(0, 60));
+  check("compare sorted asc", /Hunyuan Hy4 Flash|GPT-6 Luna|Qwen4-35B-A3B/.test(rows[0].textContent), rows[0].textContent.slice(0, 60));
   click(win, $("#tc-sample", doc));
   await sleep(400);
   check("sample loads tokens", Number($("#tc-tokens", doc).textContent.replace(/,/g, "")) > 50);
