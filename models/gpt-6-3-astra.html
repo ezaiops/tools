@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT-6.3 Astra API pricing in 2026: cost per 1M tokens | ezaiops tools</title>
+<meta name="description" content="GPT-6.3 Astra costs $8 per 1M input tokens and $40 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="canonical" href="https://tools.ezaiops.com/models/gpt-6-3-astra.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/gpt-6-3-astra.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/gpt-6-3-astra.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/gpt-6-3-astra.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GPT-6.3 Astra API pricing in 2026: cost per 1M tokens | ezaiops tools">
+<meta property="og:description" content="GPT-6.3 Astra costs $8 per 1M input tokens and $40 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does GPT-6.3 Astra cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$8.00 per 1M input tokens and $40.00 per 1M output tokens, unchanged from GPT-6.2 Astra. Cached input bills at $0.40 per 1M; cache writes cost $10.00 per 1M for 30-minute retention or $20.00 for 12 hours. Batch and Flex run at half price, Fast at 2x and Ultrafast at 3x, and eligible background requests are 30-40% below Standard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GPT-6.3 Astra still charge more for long prompts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The 272K cliff carries over: a request above 272K input tokens re-bills the entire request at $16.00 input, $0.80 cached and $60.00 output. Size long-document pipelines against the higher tier from the start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is new in GPT-6.3 Astra versus GPT-6.2 Astra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The headline price is identical, but Standard and Fast API processing are 25% faster, ChatGPT Plus through Enterprise allowances triple, and Astra can perceive motion and sound natively for the first time. On Artificial Analysis' index it scores 64 at max effort, one point behind Claude Fable 5.2's 65 and ahead of Gemini 4 Neon's 62, while one head-to-head put a comparable task at roughly a quarter of Fable 5.2's cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a specialized GPT-6.3 Astra configuration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI lists a healthcare configuration, gpt-6.3-astra-healthcare, at the same $8/$40 rate with promotional pricing through 2026-12-31. It is a gated configuration rather than a general model, so it is not tracked here."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="logo">ez</span>ezaiops <small>tools</small></a>
+    <nav class="site-nav">
+      <a href="/">Tools</a>
+      <a href="/models/index.html">LLM pricing</a>
+      <a href="https://ezaiops.com/en/" title="ezaiops.com — AI agent observability &amp; LLMOps field notes (in English)">Blog</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/">Home</a> / <a href="/models/index.html">LLM pricing</a> / GPT-6.3 Astra<a class="main-site-link" href="https://ezaiops.com/en/">ezaiops.com ↗</a></nav>
+
+  <h1>GPT-6.3 Astra API pricing: cost per 1M tokens</h1>
+  <p class="lead">GPT-6.3 Astra currently costs <strong>$8 per 1M input tokens</strong> and
+  <strong>$40 per 1M output tokens</strong> through the OpenAI API. Flagship, released 2026-12-11. Same $8/$40 per 1M and $0.40 cache reads as GPT-6.2 Astra, which it replaces; Standard and Fast API speed up 25%. First Astra with native audio and video perception. Prompts above 272K tokens bill the whole request at $16/$60.
+  Prices below were verified against official pricing documentation on 2026-12-12.</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">Input / 1M tokens</div><div class="v">$8</div></div>
+      <div class="stat"><div class="k">Output / 1M tokens</div><div class="v">$40</div></div>
+      <div class="stat"><div class="k">Output multiple</div><div class="v">5.0×</div></div>
+      <div class="stat"><div class="k">Context window</div><div class="v">1.05M</div></div>
+    </div>
+    
+
+    <table class="data">
+      <thead><tr><th>Tier</th><th class="num">Input / 1M</th><th class="num">Output / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>Standard rate</td><td class="num">$8</td><td class="num">$40</td></tr>
+        <tr><td>Above 272,000 tokens per request</td><td class="num">$16</td><td class="num">$60</td></tr>
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>Cached input</dt><dd>$0.40</dd></dl>
+    <p class="note">Verify current rates on the OpenAI pricing page before committing budget —
+    providers adjust prices frequently, and long-context or caching discounts may not show up
+    in the headline numbers.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Quick cost calculator for GPT-6.3 Astra</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">Input tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">Output tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">One request (this volume)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 such requests</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">GPT-6.3 Astra vs nearby models (blended at a 3:1 input:output ratio)</h2>
+    <table class="data">
+      <thead><tr><th>Model</th><th>Provider</th><th class="num">Input</th><th class="num">Output</th><th class="num">Cached in</th><th>Context</th></tr></thead>
+      <tbody><tr><td><a href="/models/claude-opus-5.html">Claude Opus 5</a></td><td>Anthropic</td><td class="num">$5</td><td class="num">$25</td><td class="num">$0.50</td><td>1M</td></tr><tr><td><a href="/models/gpt-5-6-sol.html">GPT-5.6 Sol</a></td><td>OpenAI</td><td class="num">$5</td><td class="num">$30</td><td class="num">$0.50</td><td>—</td></tr><tr style="background:var(--accent-soft)"><td><strong>GPT-6.3 Astra</strong></td><td>OpenAI</td><td class="num">$8</td><td class="num">$40</td><td class="num">$0.40</td><td>1.05M</td></tr><tr><td><a href="/models/gpt-6-2-astra.html">GPT-6.2 Astra</a></td><td>OpenAI</td><td class="num">$8</td><td class="num">$40</td><td class="num">$0.40</td><td>1.05M</td></tr><tr><td><a href="/models/claude-fable-5-2.html">Claude Fable 5.2</a></td><td>Anthropic</td><td class="num">$8</td><td class="num">$40</td><td class="num">$0.20</td><td>1M</td></tr></tbody>
+    </table>
+    <p class="note">The full 58-model comparison lives on the <a href="/models/index.html">pricing hub</a>,
+    and the <a href="/tools/token-counter.html">token &amp; cost calculator</a> will price your actual prompt.</p>
+  </section>
+
+  <section class="prose">
+    <h2>What GPT-6.3 Astra costs</h2><p>$8 per 1M input tokens and $40 per 1M output tokens, with cache reads at $0.40 — the same card as GPT-6.2 Astra, which it replaces on 2026-12-11. Cache writes are $10.00 per 1M for 30 minutes or $20.00 for 12 hours, Batch and Flex run at half price, and eligible background requests are 30% below Standard on a 2-hour window or 40% on an 8-hour window.</p><p>The 272K long-context cliff is unchanged: cross 272K input tokens and the whole request re-bills at $16/$60. OpenAI's docs apply that premium to the entire request rather than just the excess, so plan long-document workloads against the higher tier from the start.</p><h2>Faster service, native perception, same price</h2><p>OpenAI kept the $8/$40 flagship price and spent the release on throughput and capability. Standard and Fast API processing are 25% faster, ChatGPT Plus through Enterprise usage allowances triple, and Astra can directly perceive motion and sound for the first time — the input stack accepts text, images, audio and files.</p><p>On Artificial Analysis' intelligence index GPT-6.3 Astra reaches 64 at maximum effort, one point behind Claude Fable 5.2 and two ahead of Gemini 4 Neon. One head-to-head put a comparable task at roughly a quarter of Fable 5.2's cost. Treat either number as a snapshot: the practical choice still hinges on cache hit rate, throughput and the 272K cliff on your own workload.</p>
+
+    <h2>Frequently asked questions</h2>
+    <details class="faq"><summary>How much does GPT-6.3 Astra cost per 1M tokens?</summary>
+      <div class="faq-body">$8.00 per 1M input tokens and $40.00 per 1M output tokens, unchanged from GPT-6.2 Astra. Cached input bills at $0.40 per 1M; cache writes cost $10.00 per 1M for 30-minute retention or $20.00 for 12 hours. Batch and Flex run at half price, Fast at 2x and Ultrafast at 3x, and eligible background requests are 30-40% below Standard.</div></details>
+    <details class="faq"><summary>Does GPT-6.3 Astra still charge more for long prompts?</summary>
+      <div class="faq-body">Yes. The 272K cliff carries over: a request above 272K input tokens re-bills the entire request at $16.00 input, $0.80 cached and $60.00 output. Size long-document pipelines against the higher tier from the start.</div></details>
+    <details class="faq"><summary>What is new in GPT-6.3 Astra versus GPT-6.2 Astra?</summary>
+      <div class="faq-body">The headline price is identical, but Standard and Fast API processing are 25% faster, ChatGPT Plus through Enterprise allowances triple, and Astra can perceive motion and sound natively for the first time. On Artificial Analysis' index it scores 64 at max effort, one point behind Claude Fable 5.2's 65 and ahead of Gemini 4 Neon's 62, while one head-to-head put a comparable task at roughly a quarter of Fable 5.2's cost.</div></details>
+    <details class="faq"><summary>Is there a specialized GPT-6.3 Astra configuration?</summary>
+      <div class="faq-body">OpenAI lists a healthcare configuration, gpt-6.3-astra-healthcare, at the same $8/$40 rate with promotional pricing through 2026-12-31. It is a gated configuration rather than a general model, so it is not tracked here.</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>Ad slot</strong>
+  Google AdSense placeholder — activated once the site is approved and has steady traffic.
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Popular tools</h4>
+        <ul>
+          <li><a href="/tools/token-counter.html">LLM token &amp; cost calculator</a></li>
+          <li><a href="/tools/json-formatter.html">JSON formatter</a></li>
+          <li><a href="/tools/regex-tester.html">Regex tester</a></li>
+          <li><a href="/tools/cron-explainer.html">Cron explainer</a></li>
+          <li><a href="/tools/encode-decode.html">Base64 / URL / hash</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LLM pricing</h4>
+        <ul>
+          <li><a href="/models/index.html">All models</a></li>
+          <li><a href="/models/gpt-6-astra.html">GPT-6 Astra pricing</a></li>
+          <li><a href="/models/claude-fable-5-1.html">Claude Fable 5.1 pricing</a></li>
+          <li><a href="/models/gemini-4-argon.html">Gemini 4 Argon pricing</a></li>
+          <li><a href="/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/en/">ezaiops.com</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; your input never leaves your browser</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "gpt-6-3-astra") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

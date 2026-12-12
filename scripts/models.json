@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "models": [
+    {
+      "id": "gpt-6-3-astra",
+      "rank": 1,
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "input": 8.0,
+      "output": 40.0,
+      "cached_input": 0.4,
+      "context": "1.05M",
+      "tier_threshold": 272000,
+      "input_high": 16.0,
+      "output_high": 60.0,
+      "note": "Flagship, released 2026-12-11. Same $8/$40 per 1M and $0.40 cache reads as GPT-6.2 Astra, which it replaces; Standard and Fast API speed up 25%. First Astra with native audio and video perception. Prompts above 272K tokens bill the whole request at $16/$60",
+      "detail": {
+        "verified": "2026-12-12",
+        "faq": [
+          {
+            "q": "How much does GPT-6.3 Astra cost per 1M tokens?",
+            "a": "$8.00 per 1M input tokens and $40.00 per 1M output tokens, unchanged from GPT-6.2 Astra. Cached input bills at $0.40 per 1M; cache writes cost $10.00 per 1M for 30-minute retention or $20.00 for 12 hours. Batch and Flex run at half price, Fast at 2x and Ultrafast at 3x, and eligible background requests are 30-40% below Standard."
+          },
+          {
+            "q": "Does GPT-6.3 Astra still charge more for long prompts?",
+            "a": "Yes. The 272K cliff carries over: a request above 272K input tokens re-bills the entire request at $16.00 input, $0.80 cached and $60.00 output. Size long-document pipelines against the higher tier from the start."
+          },
+          {
+            "q": "What is new in GPT-6.3 Astra versus GPT-6.2 Astra?",
+            "a": "The headline price is identical, but Standard and Fast API processing are 25% faster, ChatGPT Plus through Enterprise allowances triple, and Astra can perceive motion and sound natively for the first time. On Artificial Analysis' index it scores 64 at max effort, one point behind Claude Fable 5.2's 65 and ahead of Gemini 4 Neon's 62, while one head-to-head put a comparable task at roughly a quarter of Fable 5.2's cost."
+          },
+          {
+            "q": "Is there a specialized GPT-6.3 Astra configuration?",
+            "a": "OpenAI lists a healthcare configuration, gpt-6.3-astra-healthcare, at the same $8/$40 rate with promotional pricing through 2026-12-31. It is a gated configuration rather than a general model, so it is not tracked here."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What GPT-6.3 Astra costs",
+            "paras": [
+              "$8 per 1M input tokens and $40 per 1M output tokens, with cache reads at $0.40 — the same card as GPT-6.2 Astra, which it replaces on 2026-12-11. Cache writes are $10.00 per 1M for 30 minutes or $20.00 for 12 hours, Batch and Flex run at half price, and eligible background requests are 30% below Standard on a 2-hour window or 40% on an 8-hour window.",
+              "The 272K long-context cliff is unchanged: cross 272K input tokens and the whole request re-bills at $16/$60. OpenAI's docs apply that premium to the entire request rather than just the excess, so plan long-document workloads against the higher tier from the start."
+            ]
+          },
+          {
+            "h2": "Faster service, native perception, same price",
+            "paras": [
+              "OpenAI kept the $8/$40 flagship price and spent the release on throughput and capability. Standard and Fast API processing are 25% faster, ChatGPT Plus through Enterprise usage allowances triple, and Astra can directly perceive motion and sound for the first time — the input stack accepts text, images, audio and files.",
+              "On Artificial Analysis' intelligence index GPT-6.3 Astra reaches 64 at maximum effort, one point behind Claude Fable 5.2 and two ahead of Gemini 4 Neon. One head-to-head put a comparable task at roughly a quarter of Fable 5.2's cost. Treat either number as a snapshot: the practical choice still hinges on cache hit rate, throughput and the 272K cliff on your own workload."
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "gpt-6-2-astra",
       "rank": 1,
@@ -13,7 +64,7 @@
       "tier_threshold": 272000,
       "input_high": 16.0,
       "output_high": 60.0,
-      "note": "Flagship, released 2026-11-18. $8/$40 per 1M with $0.40 cache reads — 20% below GPT-6 Astra's $10/$50, matching Claude Fable 5.2. Prompts above 272K tokens bill the whole request at $16/$60",
+      "note": "Previous flagship, released 2026-11-18 and superseded by GPT-6.3 Astra on 2026-12-11. $8/$40 per 1M with $0.40 cache reads — 20% below GPT-6 Astra's $10/$50. Prompts above 272K tokens bill the whole request at $16/$60",
       "detail": {
         "verified": "2026-11-26",
         "faq": [
