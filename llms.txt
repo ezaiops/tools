@@ -8,7 +8,7 @@ Two sites: tools.ezaiops.com (this one, English with a full Chinese edition unde
 
 Per 1M tokens. USD is the international list price; CNY is the mainland China list price where the provider publishes one. These are separate rate cards, not currency conversions — the same model is often priced differently in each region.
 
-Data verified 2026-12-12 against official provider documentation.
+Data verified 2026-12-15 against official provider documentation.
 
 - [All 58 models](https://tools.ezaiops.com/models/index.html): full table with input, output, cached input, context window and long-context tiers
 - [GPT-6.3 Astra](https://tools.ezaiops.com/models/gpt-6-3-astra.html): input $8, output $40 per 1M, 1.05M context

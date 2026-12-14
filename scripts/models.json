@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "models": [
     {
       "id": "gpt-6-3-astra",
@@ -617,15 +617,15 @@
         "peak_days": "Mon-Fri",
         "window_label": "Weekday peak (UTC 01:00-04:00 and 06:00-10:00)"
       },
-      "note": "1017 snapshot released 2026-10-17: same price, but outputs run ~30% shorter so cost per task drops. Off-peak rates shown; weekday peak doubles to $0.30/$1.20. Multimodal, open weights, 1M context, 384K max output",
+      "note": "1214 snapshot released 2026-12-14; now serves the deepseek-flash API name with parallel tool calls for coding agents and computer use. Price unchanged; off-peak rates shown, weekday peak doubles to $0.30/$1.20. Multimodal, open weights, 1M context, 384K max output",
       "specs": {
         "Max output": "384K",
         "Image input": "Supported",
         "Concurrency limit": "2,500",
-        "Model version": "V4.1-Flash-1017"
+        "Model version": "V4.1-Flash-1214"
       },
       "detail": {
-        "verified": "2026-10-24",
+        "verified": "2026-12-15",
         "tables": [
           {
             "title": "Cost per workload: off-peak vs weekday peak",
@@ -671,11 +671,11 @@
         ],
         "sections": [
           {
-            "h2": "What DeepSeek V4.1 Flash actually costs in October 2026",
+            "h2": "What DeepSeek V4.1 Flash actually costs in December 2026",
             "paras": [
               "$0.15 per 1M input and $0.60 per 1M output are off-peak rates. DeepSeek bills double during two weekday windows, 01:00-04:00 and 06:00-10:00 UTC, which cover seven hours a day, five days a week — about 21% of the calendar. Weekends and Chinese public holidays bill off-peak all day, so roughly 79% of the week sits at the rates on this page.",
               "Cache hits cost $0.003 per 1M tokens, fifty times cheaper than a miss at $0.15. For an agent that resends the same system prompt most of the input never pays the full rate: the worked example below runs at $2.33 a month instead of $6.30.",
-              "The 1017 snapshot, released 2026-10-17, kept the price and cut output length by roughly 30%. Cost per finished task fell without a rate change, which is why per-token price is a poor proxy for cost per outcome."
+              "The 1214 snapshot, released 2026-12-14, now serves the deepseek-flash API name. It adds parallel tool calls for coding agents and computer use at the same price; the retired deepseek-v4-flash aliases route to it and bill at the Flash rate. Per-token price still says little about cost per finished task, which is why the worked examples below matter."
             ]
           },
           {
@@ -704,8 +704,8 @@
             "a": "Yes. Flash is multimodal while V4 Pro is text-only, which is often the deciding difference for document, screenshot and chart workloads."
           },
           {
-            "q": "What changed in the 1017 snapshot?",
-            "a": "Same price, but outputs run about 30% shorter, so cost per completed task dropped. The model name is deepseek-flash; the retired deepseek-v4-flash aliases are served by this snapshot and billed at the Flash price."
+            "q": "What changed in the 1214 snapshot?",
+            "a": "Released 2026-12-14, it now serves the deepseek-flash API name and adds parallel tool calls for coding agents and computer use. Price is unchanged from the 1017 snapshot; the retired deepseek-v4-flash aliases are served by this snapshot and billed at the Flash price."
           }
         ]
       }

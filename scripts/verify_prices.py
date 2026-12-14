@@ -37,7 +37,7 @@ ALIASES = {
     "grok-4-7": "x-ai/grok-4.7",
     "grok-4-5": "x-ai/grok-4.5",
     "grok-4-3": "x-ai/grok-4.3",
-    "deepseek-v4-1-flash": "deepseek/deepseek-v4.1-flash",
+    "deepseek-v4-1-flash": "deepseek/deepseek-v4.1-flash-1214",
     "deepseek-v4-pro": "deepseek/deepseek-v4-pro",
     "glm-5-4": "z-ai/glm-5.4",
     "glm-5-3": "z-ai/glm-5.3",
