@@ -32,7 +32,7 @@
       "name": "Does the Gemini 4 Hydrogen context window cost extra?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The published context window is charged at a flat per-token rate. Released 2026-11-13 as the high-efficiency workhorse of the Gemini 4 family. $1.50/$7.50 with $0.075 cache reads, a unified 1M-token context window with no long-context premium, and a free tier. Unlike Argon and Carbon there is no scheduled price rise. Thinking tokens are billed as output"
+        "text": "The published context window is charged at a flat per-token rate. Released 2026-11-13, superseded by Gemini Helium on 2026-12-18 at the same $1.50/$7.50 with $0.075 cache reads. Unified 1M-token context with no long-context premium and a free tier; thinking tokens billed as output"
       }
     },
     {
@@ -68,7 +68,7 @@
   <h1>Gemini 4 Hydrogen API 价格:每 1M token 成本</h1>
   <p class="lead">Gemini 4 Hydrogen 通过 Google API 的价格:每 1M 输入 tokens
   <strong>$1.50</strong>、每 1M 输出 tokens
-  <strong>$7.50</strong>。2026-11-13 发布的 Gemini 4 系列高性价比档,$1.50/$7.50,缓存读取 $0.075;统一 1M 上下文且无长上下文溢价,提供免费层;没有到期涨价,与 Argon/Carbon 在 2026-12-01 翻倍不同。
+  <strong>$7.50</strong>。2026-11-13 发布,2026-12-18 被 Gemini Helium 同价取代。$1.50/$7.50,缓存读取 $0.075;统一 1M 上下文无长上下文溢价,提供免费层,思考 token 按输出计费。
   以下价格已于 2026-11-14 对照官方定价文档核实。</p>
 
   <section class="panel">
@@ -115,9 +115,9 @@
     <h2 style="margin-top:0;font-size:16px">Gemini 4 Hydrogen 与邻近模型对比(按输入:输出 3:1 混合)</h2>
     <table class="data">
       <thead><tr><th>模型</th><th>提供商</th><th class="num">输入</th><th class="num">输出</th><th class="num">缓存输入</th><th>上下文</th></tr></thead>
-      <tbody><tr><td><a href="/zh/models/grok-4-5.html">Grok 4.5</a></td><td>xAI</td><td class="num">$2</td><td class="num">$6</td><td class="num">—</td><td>—</td></tr><tr><td><a href="/zh/models/mistral-medium-3-5.html">Mistral Medium 3.5</a></td><td>Mistral</td><td class="num">$1.50</td><td class="num">$7.50</td><td class="num">—</td><td>—</td></tr><tr style="background:var(--accent-soft)"><td><strong>Gemini 4 Hydrogen</strong></td><td>Google</td><td class="num">$1.50</td><td class="num">$7.50</td><td class="num">$0.075</td><td>1.05M</td></tr><tr><td><a href="/zh/models/gpt-6-2-sol.html">GPT-6.2 Sol</a></td><td>OpenAI</td><td class="num">$2</td><td class="num">$10</td><td class="num">$0.10</td><td>1.05M</td></tr><tr><td><a href="/zh/models/gpt-6-1-sol.html">GPT-6.1 Sol</a></td><td>OpenAI</td><td class="num">$2</td><td class="num">$10</td><td class="num">$0.10</td><td>1.05M</td></tr></tbody>
+      <tbody><tr><td><a href="/zh/models/mistral-medium-3-5.html">Mistral Medium 3.5</a></td><td>Mistral</td><td class="num">$1.50</td><td class="num">$7.50</td><td class="num">—</td><td>—</td></tr><tr><td><a href="/zh/models/gemini-helium.html">Gemini Helium</a></td><td>Google</td><td class="num">$1.50</td><td class="num">$7.50</td><td class="num">$0.075</td><td>1M</td></tr><tr style="background:var(--accent-soft)"><td><strong>Gemini 4 Hydrogen</strong></td><td>Google</td><td class="num">$1.50</td><td class="num">$7.50</td><td class="num">$0.075</td><td>1.05M</td></tr><tr><td><a href="/zh/models/gpt-6-2-sol.html">GPT-6.2 Sol</a></td><td>OpenAI</td><td class="num">$2</td><td class="num">$10</td><td class="num">$0.10</td><td>1.05M</td></tr><tr><td><a href="/zh/models/gpt-6-1-sol.html">GPT-6.1 Sol</a></td><td>OpenAI</td><td class="num">$2</td><td class="num">$10</td><td class="num">$0.10</td><td>1.05M</td></tr></tbody>
     </table>
-    <p class="note">完整的 58 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
+    <p class="note">完整的 61 款模型对比见<a href="/zh/models/index.html">价格中心</a>,
     而<a href="/zh/tools/token-counter.html">分词与成本计算器</a>可为你的真实 prompt 计价。</p>
   </section>
 
@@ -129,7 +129,7 @@
     <details class="faq"><summary>Gemini 4 Hydrogen 每 1M token 多少钱?</summary>
       <div class="faq-body">每 1M 输入 tokens $1.50、每 1M 输出 tokens $7.50 支持缓存的场景下,缓存输入按 $0.075/1M tokens 计费。</div></details>
     <details class="faq"><summary>Gemini 4 Hydrogen 的上下文窗口要额外收费吗?</summary>
-      <div class="faq-body">公布的上下文窗口按统一的每 token 费率计费。 2026-11-13 发布的 Gemini 4 系列高性价比档,$1.50/$7.50,缓存读取 $0.075;统一 1M 上下文且无长上下文溢价,提供免费层;没有到期涨价,与 Argon/Carbon 在 2026-12-01 翻倍不同</div></details>
+      <div class="faq-body">公布的上下文窗口按统一的每 token 费率计费。 2026-11-13 发布,2026-12-18 被 Gemini Helium 同价取代。$1.50/$7.50,缓存读取 $0.075;统一 1M 上下文无长上下文溢价,提供免费层,思考 token 按输出计费</div></details>
     <details class="faq"><summary>规模化运行 Gemini 4 Hydrogen 最省钱的方式是什么?</summary>
       <div class="faq-body">保持稳定的 prompt 前缀以命中缓存;缓存输入按 $0.075/1M 计费,限制输出长度,把异步任务安排进厂商按时间计价的非高峰窗口,并把容易处理的约 80% 流量切到更低档位。</div></details>
     

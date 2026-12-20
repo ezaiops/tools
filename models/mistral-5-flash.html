@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistral 5 Flash API pricing in 2026: cost per 1M tokens | ezaiops tools</title>
+<meta name="description" content="Mistral 5 Flash costs $0.21 per 1M input tokens and $0.60 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="canonical" href="https://tools.ezaiops.com/models/mistral-5-flash.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/mistral-5-flash.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/mistral-5-flash.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/mistral-5-flash.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mistral 5 Flash API pricing in 2026: cost per 1M tokens | ezaiops tools">
+<meta property="og:description" content="Mistral 5 Flash costs $0.21 per 1M input tokens and $0.60 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Mistral 5 Flash cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mistral's official API card lists $0.21 per 1M input tokens, $0.60 per 1M output tokens and $0.025 for cached input. Some aggregators show a lower preview rate near $0.084/$0.24 — when comparing, use the official Mistral card, which is what this page quotes. Regional EU inference adds 10%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Mistral 5 Flash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 422B-parameter Mixture-of-Experts model with about 24B active, jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. It is a public-preview open-weight model under the Mistral Ecosystem Open-Weight license, with a 1M-token context, 256K max output and text plus image input, built for agentic and coding workloads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Mistral 5 Flash really open weight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Mistral published the weights on Hugging Face under the Mistral Ecosystem Open-Weight license on 2026-12-17. It is a public preview rather than a stable release, so the license and weights may still change. The API is available now at the price on this page."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="logo">ez</span>ezaiops <small>tools</small></a>
+    <nav class="site-nav">
+      <a href="/">Tools</a>
+      <a href="/models/index.html">LLM pricing</a>
+      <a href="https://ezaiops.com/en/" title="ezaiops.com — AI agent observability &amp; LLMOps field notes (in English)">Blog</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/">Home</a> / <a href="/models/index.html">LLM pricing</a> / Mistral 5 Flash<a class="main-site-link" href="https://ezaiops.com/en/">ezaiops.com ↗</a></nav>
+
+  <h1>Mistral 5 Flash API pricing: cost per 1M tokens</h1>
+  <p class="lead">Mistral 5 Flash currently costs <strong>$0.21 per 1M input tokens</strong> and
+  <strong>$0.60 per 1M output tokens</strong> through the Mistral API. Public preview open-weight model, released 2026-12-17 (NemoChonk). 422B total / 24B active MoE, jointly pretrained with NVIDIA's Nemotron Coalition, 1M context and 256K output. Official API $0.21/$0.60 with $0.025 cache reads; some aggregators list a lower preview rate.
+  Prices below were verified against official pricing documentation on 2026-12-21.</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">Input / 1M tokens</div><div class="v">$0.21</div></div>
+      <div class="stat"><div class="k">Output / 1M tokens</div><div class="v">$0.60</div></div>
+      <div class="stat"><div class="k">Output multiple</div><div class="v">2.9×</div></div>
+      <div class="stat"><div class="k">Context window</div><div class="v">1M</div></div>
+    </div>
+    
+
+    <table class="data">
+      <thead><tr><th>Tier</th><th class="num">Input / 1M</th><th class="num">Output / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>Standard rate</td><td class="num">$0.21</td><td class="num">$0.60</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>Cached input</dt><dd>$0.025</dd></dl>
+    <p class="note">Verify current rates on the Mistral pricing page before committing budget —
+    providers adjust prices frequently, and long-context or caching discounts may not show up
+    in the headline numbers.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Quick cost calculator for Mistral 5 Flash</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">Input tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">Output tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">One request (this volume)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 such requests</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Mistral 5 Flash vs nearby models (blended at a 3:1 input:output ratio)</h2>
+    <table class="data">
+      <thead><tr><th>Model</th><th>Provider</th><th class="num">Input</th><th class="num">Output</th><th class="num">Cached in</th><th>Context</th></tr></thead>
+      <tbody><tr><td><a href="/models/minimax-m3-1-flash.html">MiniMax M3.1 Flash</a></td><td>MiniMax</td><td class="num">$0.15</td><td class="num">$0.60</td><td class="num">$0.015</td><td>1M</td></tr><tr><td><a href="/models/mistral-small-4.html">Mistral Small 4</a></td><td>Mistral</td><td class="num">$0.15</td><td class="num">$0.60</td><td class="num">$0.015</td><td>131K</td></tr><tr style="background:var(--accent-soft)"><td><strong>Mistral 5 Flash</strong></td><td>Mistral</td><td class="num">$0.21</td><td class="num">$0.60</td><td class="num">$0.025</td><td>1M</td></tr><tr><td><a href="/models/gpt-5-6-luna.html">GPT-5.6 Luna</a></td><td>OpenAI</td><td class="num">$0.20</td><td class="num">$1.20</td><td class="num">—</td><td>—</td></tr><tr><td><a href="/models/minimax-m3.html">MiniMax M3</a></td><td>MiniMax</td><td class="num">$0.30</td><td class="num">$1.20</td><td class="num">$0.06</td><td>1M</td></tr></tbody>
+    </table>
+    <p class="note">The full 61-model comparison lives on the <a href="/models/index.html">pricing hub</a>,
+    and the <a href="/tools/token-counter.html">token &amp; cost calculator</a> will price your actual prompt.</p>
+  </section>
+
+  <section class="prose">
+    <h2>What Mistral 5 Flash costs</h2><p>Mistral's official price card is $0.21 per 1M input, $0.60 per 1M output and $0.025 for cache hits. OpenRouter and some other aggregators list a lower preview rate around $0.084/$0.24; this page quotes the official Mistral card, and regional EU inference adds 10% on top. Batch runs at half price.</p><p>A 500K-token prompt with 20K output costs about $0.13 uncached on the official card. Cache hits are roughly one eighth of the input rate, so agent loops that resend a shared system prompt are the cheapest fit. Weights can also be self-hosted under the open-weight license if data control matters more than the per-token rate.</p><h2>Nemotron co-pretraining and a 422B MoE</h2><p>Mistral 5 Flash — nicknamed NemoChonk — is a 422B-parameter MoE with about 24B active per token, jointly pretrained with NVIDIA's Nemotron Coalition and post-trained by Mistral. It carries a 1M-token context with 256K max output, accepts text and images, and targets reasoning, coding and agentic work. Mistral reports it nearly matches DeepSeek V4.1 Flash 1214 on its benchmark at slightly lower test cost; treat that as a vendor result.</p><p>It shipped as a public preview on 2026-12-17 with weights under the Mistral Ecosystem Open-Weight license, alongside the smaller Nano. Preview status means the license and weights are still evolving, but the hosted API is live at the price above. For latency-sensitive, high-volume work the Nano tier is the cheaper rung of the same family.</p>
+
+    <h2>Frequently asked questions</h2>
+    <details class="faq"><summary>How much does Mistral 5 Flash cost per 1M tokens?</summary>
+      <div class="faq-body">Mistral's official API card lists $0.21 per 1M input tokens, $0.60 per 1M output tokens and $0.025 for cached input. Some aggregators show a lower preview rate near $0.084/$0.24 — when comparing, use the official Mistral card, which is what this page quotes. Regional EU inference adds 10%.</div></details>
+    <details class="faq"><summary>What is Mistral 5 Flash?</summary>
+      <div class="faq-body">A 422B-parameter Mixture-of-Experts model with about 24B active, jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. It is a public-preview open-weight model under the Mistral Ecosystem Open-Weight license, with a 1M-token context, 256K max output and text plus image input, built for agentic and coding workloads.</div></details>
+    <details class="faq"><summary>Is Mistral 5 Flash really open weight?</summary>
+      <div class="faq-body">Yes. Mistral published the weights on Hugging Face under the Mistral Ecosystem Open-Weight license on 2026-12-17. It is a public preview rather than a stable release, so the license and weights may still change. The API is available now at the price on this page.</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>Ad slot</strong>
+  Google AdSense placeholder — activated once the site is approved and has steady traffic.
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Popular tools</h4>
+        <ul>
+          <li><a href="/tools/token-counter.html">LLM token &amp; cost calculator</a></li>
+          <li><a href="/tools/json-formatter.html">JSON formatter</a></li>
+          <li><a href="/tools/regex-tester.html">Regex tester</a></li>
+          <li><a href="/tools/cron-explainer.html">Cron explainer</a></li>
+          <li><a href="/tools/encode-decode.html">Base64 / URL / hash</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LLM pricing</h4>
+        <ul>
+          <li><a href="/models/index.html">All models</a></li>
+          <li><a href="/models/gpt-6-astra.html">GPT-6 Astra pricing</a></li>
+          <li><a href="/models/claude-fable-5-1.html">Claude Fable 5.1 pricing</a></li>
+          <li><a href="/models/gemini-4-argon.html">Gemini 4 Argon pricing</a></li>
+          <li><a href="/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/en/">ezaiops.com</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; your input never leaves your browser</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "mistral-5-flash") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

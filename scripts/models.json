@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "models": [
     {
       "id": "gpt-6-3-astra",
@@ -1224,6 +1224,112 @@
       "note": "European provider, mid-tier flagship"
     },
     {
+      "id": "mistral-5-flash",
+      "rank": 8,
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "input": 0.21,
+      "output": 0.6,
+      "cached_input": 0.025,
+      "context": "1M",
+      "note": "Public preview open-weight model, released 2026-12-17 (NemoChonk). 422B total / 24B active MoE, jointly pretrained with NVIDIA's Nemotron Coalition, 1M context and 256K output. Official API $0.21/$0.60 with $0.025 cache reads; some aggregators list a lower preview rate",
+      "specs": {
+        "Model ID": "mistral-5-flash",
+        "Parameters": "422B total / 24B active",
+        "Architecture": "Sparse MoE, Nemotron co-pretrained",
+        "Context": "1,048,576 tokens",
+        "Max output": "256K",
+        "Input modalities": "Text, image",
+        "Open weights": "Yes, Mistral Ecosystem Open-Weight (public preview)"
+      },
+      "detail": {
+        "verified": "2026-12-21",
+        "faq": [
+          {
+            "q": "How much does Mistral 5 Flash cost per 1M tokens?",
+            "a": "Mistral's official API card lists $0.21 per 1M input tokens, $0.60 per 1M output tokens and $0.025 for cached input. Some aggregators show a lower preview rate near $0.084/$0.24 — when comparing, use the official Mistral card, which is what this page quotes. Regional EU inference adds 10%."
+          },
+          {
+            "q": "What is Mistral 5 Flash?",
+            "a": "A 422B-parameter Mixture-of-Experts model with about 24B active, jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. It is a public-preview open-weight model under the Mistral Ecosystem Open-Weight license, with a 1M-token context, 256K max output and text plus image input, built for agentic and coding workloads."
+          },
+          {
+            "q": "Is Mistral 5 Flash really open weight?",
+            "a": "Yes. Mistral published the weights on Hugging Face under the Mistral Ecosystem Open-Weight license on 2026-12-17. It is a public preview rather than a stable release, so the license and weights may still change. The API is available now at the price on this page."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Mistral 5 Flash costs",
+            "paras": [
+              "Mistral's official price card is $0.21 per 1M input, $0.60 per 1M output and $0.025 for cache hits. OpenRouter and some other aggregators list a lower preview rate around $0.084/$0.24; this page quotes the official Mistral card, and regional EU inference adds 10% on top. Batch runs at half price.",
+              "A 500K-token prompt with 20K output costs about $0.13 uncached on the official card. Cache hits are roughly one eighth of the input rate, so agent loops that resend a shared system prompt are the cheapest fit. Weights can also be self-hosted under the open-weight license if data control matters more than the per-token rate."
+            ]
+          },
+          {
+            "h2": "Nemotron co-pretraining and a 422B MoE",
+            "paras": [
+              "Mistral 5 Flash — nicknamed NemoChonk — is a 422B-parameter MoE with about 24B active per token, jointly pretrained with NVIDIA's Nemotron Coalition and post-trained by Mistral. It carries a 1M-token context with 256K max output, accepts text and images, and targets reasoning, coding and agentic work. Mistral reports it nearly matches DeepSeek V4.1 Flash 1214 on its benchmark at slightly lower test cost; treat that as a vendor result.",
+              "It shipped as a public preview on 2026-12-17 with weights under the Mistral Ecosystem Open-Weight license, alongside the smaller Nano. Preview status means the license and weights are still evolving, but the hosted API is live at the price above. For latency-sensitive, high-volume work the Nano tier is the cheaper rung of the same family."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "rank": 9,
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "input": 0.105,
+      "output": 0.3,
+      "cached_input": 0.0125,
+      "context": "1M",
+      "note": "Public preview open-weight model, released 2026-12-17 (NemoChonk). 95B total / 6.7B active MoE, jointly pretrained with NVIDIA's Nemotron Coalition, 1M context and 256K output. Official API $0.105/$0.30 with $0.0125 cache reads; built for high-volume, latency-sensitive workloads",
+      "specs": {
+        "Model ID": "mistral-5-nano",
+        "Parameters": "95B total / 6.7B active",
+        "Architecture": "Sparse MoE, Nemotron co-pretrained",
+        "Context": "1,048,576 tokens",
+        "Max output": "256K",
+        "Input modalities": "Text, image",
+        "Open weights": "Yes, Mistral Ecosystem Open-Weight (public preview)"
+      },
+      "detail": {
+        "verified": "2026-12-21",
+        "faq": [
+          {
+            "q": "How much does Mistral 5 Nano cost per 1M tokens?",
+            "a": "Mistral's official API card lists $0.105 per 1M input tokens, $0.30 per 1M output tokens and $0.0125 for cached input — half the Flash rate. Aggregators may show a lower preview rate; this page uses the official Mistral card. Regional EU inference adds 10%."
+          },
+          {
+            "q": "What is Mistral 5 Nano?",
+            "a": "A 95B-parameter MoE with about 6.7B active per token, jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. It is a public-preview open-weight model with a 1M-token context, 256K max output and text plus image input, tuned for high-volume, latency- and cost-sensitive workloads."
+          },
+          {
+            "q": "When should I pick Nano over Mistral 5 Flash?",
+            "a": "Nano is half the price of Flash and small enough to run on a single high-memory GPU from its open weights, which suits routing, classification, high-frequency extraction and anything where latency dominates. Flash is the 422B/24B-active tier for harder reasoning and coding. Both share the same 1M context and open-weight license."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Mistral 5 Nano costs",
+            "paras": [
+              "Mistral's official card is $0.105 per 1M input, $0.30 per 1M output and $0.0125 for cache hits — exactly half the Mistral 5 Flash rates. Aggregators show a lower preview rate around $0.042/$0.12; this page quotes the official Mistral card, and regional EU inference adds 10%. Batch processing runs at half price.",
+              "At these rates a 200K-token prompt with 20K output costs about $0.027 uncached. With most of the prompt served from cache it drops to a few tenths of a cent, which is why Nano fits agent loops and repeated extraction better than a larger model. The open weights give a self-hosting path when per-call latency or data residency decides the choice."
+            ]
+          },
+          {
+            "h2": "A 95B MoE for latency-sensitive work",
+            "paras": [
+              "Mistral 5 Nano — the smaller NemoChonk — is a 95B-parameter MoE with roughly 6.7B active tokens, co-pretrained with NVIDIA's Nemotron Coalition. It shares the family's 1M-token context and 256K max output, accepts text and images, and is tuned for high-volume work where cost and latency matter more than peak reasoning depth.",
+              "It shipped as a public preview on 2026-12-17 under the Mistral Ecosystem Open-Weight license, and is small enough to run locally on a single high-memory consumer or workstation GPU with a quantized build. Preview status means weights and license may still shift; the hosted API is live at the price above. For harder agentic and coding tasks, Flash is the step up."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "mistral-large-4",
       "name": "Mistral Large 4",
       "provider": "Mistral",
@@ -1924,6 +2030,57 @@
       }
     },
     {
+      "id": "gemini-helium",
+      "rank": 19,
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "input": 1.5,
+      "output": 7.5,
+      "cached_input": 0.075,
+      "context": "1M",
+      "note": "Released 2026-12-18 as the successor to Gemini Hydrogen, same $1.50/$7.50 with $0.075 cache reads. Hits Hydrogen's top intelligence score at the default thinking tier while using 40% fewer output tokens; no long-context premium, free tier available, thinking tokens billed as output",
+      "specs": {
+        "Model ID": "gemini-helium",
+        "Predecessor": "Gemini 4 Hydrogen",
+        "Context": "1,048,576 tokens",
+        "Input modalities": "Text, image, audio, video, PDF",
+        "Free tier": "Available"
+      },
+      "detail": {
+        "verified": "2026-12-21",
+        "faq": [
+          {
+            "q": "How much does Gemini Helium cost per 1M tokens?",
+            "a": "$1.50 per 1M input tokens and $7.50 per 1M output tokens, with cached input at $0.075. That is the same card as Gemini Hydrogen, which it replaces. There is no long-context premium across the unified 1M-token window, and a free tier is available. Thinking tokens are billed as output tokens."
+          },
+          {
+            "q": "What changed from Gemini Hydrogen?",
+            "a": "Google says Helium reaches Hydrogen's top intelligence score at the default thinking tier rather than its highest, while using over 40% fewer output tokens; internal coding tests put mid-tier cost 20-30% lower and top-tier speed up to 2x. It is a same-price efficiency upgrade aimed at high-throughput coding and office workloads, not a price cut."
+          },
+          {
+            "q": "Does Gemini Helium support long context and multimodal input?",
+            "a": "Yes. It has a unified 1,048,576-token context window with no above-272K surcharge, and accepts text, images, audio, PDFs and video to produce text. It supports reasoning, function calling, JSON Schema outputs and Google Search grounding. Google describes it as implicit-caching only, with no explicit cache writes."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Gemini Helium costs",
+            "paras": [
+              "$1.50 per 1M input tokens and $7.50 per 1M output tokens, with cache reads at $0.075 — identical to the Gemini Hydrogen card it takes over. The unified 1M-token context window carries no long-context premium, so a 500K-token prompt bills at the same rate as a short one. Thinking tokens count as output, which is where the real savings from the shorter outputs show up.",
+              "A 200K-token prompt with 20K output costs about $0.45 uncached. If 150K of that prompt is a cache hit, the same call drops to about $0.26. The free tier makes small experiments free; if you are sending the same large system prompt repeatedly, the cache rate is one twentieth of the input rate and is worth engineering for."
+            ]
+          },
+          {
+            "h2": "A same-price replacement built for throughput",
+            "paras": [
+              "Google shipped Helium on 2026-12-18, only 36 days after Gemini 4 Hydrogen, and dropped the generational number from the model name. The pitch is efficiency rather than raw capability: default-tier Helium matches Hydrogen's top score, uses over 40% fewer output tokens, and Google's internal coding tests put mid-tier cost 20-30% lower and top-tier speed up to 2x.",
+              "That makes it a drop-in for high-volume, repetitive work — bug fixing, multi-step office tasks, long-document analysis and parallel sub-agents beneath a larger model. For the hardest reasoning the flagship tier still sits above it. Treat the in-house benchmarks as vendor claims until independent results land; the price card, at least, is unchanged from Hydrogen."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "gemini-4-hydrogen",
       "rank": 19,
       "name": "Gemini 4 Hydrogen",
@@ -1932,7 +2089,7 @@
       "output": 7.5,
       "cached_input": 0.075,
       "context": "1.05M",
-      "note": "Released 2026-11-13 as the high-efficiency workhorse of the Gemini 4 family. $1.50/$7.50 with $0.075 cache reads, a unified 1M-token context window with no long-context premium, and a free tier. Unlike Argon and Carbon there is no scheduled price rise. Thinking tokens are billed as output",
+      "note": "Released 2026-11-13, superseded by Gemini Helium on 2026-12-18 at the same $1.50/$7.50 with $0.075 cache reads. Unified 1M-token context with no long-context premium and a free tier; thinking tokens billed as output",
       "specs": {
         "Model ID": "gemini-4-hydrogen",
         "Context": "1,048,576 tokens",
