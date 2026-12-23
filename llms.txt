@@ -8,9 +8,9 @@ Two sites: tools.ezaiops.com (this one, English with a full Chinese edition unde
 
 Per 1M tokens. USD is the international list price; CNY is the mainland China list price where the provider publishes one. These are separate rate cards, not currency conversions — the same model is often priced differently in each region.
 
-Data verified 2026-12-21 against official provider documentation.
+Data verified 2026-12-24 against official provider documentation.
 
-- [All 61 models](https://tools.ezaiops.com/models/index.html): full table with input, output, cached input, context window and long-context tiers
+- [All 63 models](https://tools.ezaiops.com/models/index.html): full table with input, output, cached input, context window and long-context tiers
 - [GPT-6.3 Astra](https://tools.ezaiops.com/models/gpt-6-3-astra.html): input $8, output $40 per 1M, 1.05M context
 - [GPT-6.2 Astra](https://tools.ezaiops.com/models/gpt-6-2-astra.html): input $8, output $40 per 1M, 1.05M context
 - [GPT-6 Astra](https://tools.ezaiops.com/models/gpt-6-astra.html): input $10, output $50 per 1M, 1.05M context
@@ -19,14 +19,14 @@ Data verified 2026-12-21 against official provider documentation.
 - [Gemini 4 Argon](https://tools.ezaiops.com/models/gemini-4-argon.html): input $4, output $20 per 1M, 1.05M context
 - [GPT-6.2 Sol](https://tools.ezaiops.com/models/gpt-6-2-sol.html): input $2, output $10 per 1M, 1.05M context
 - [GPT-6.1 Sol](https://tools.ezaiops.com/models/gpt-6-1-sol.html): input $2, output $10 per 1M, 1.05M context
+- [Claude Opus 5.6](https://tools.ezaiops.com/models/claude-opus-5-6.html): input $4, output $20 per 1M, 1M context
 - [Claude Opus 5.5](https://tools.ezaiops.com/models/claude-opus-5-5.html): input $4, output $20 per 1M, 1M context
 - [DeepSeek V4.1 Flash](https://tools.ezaiops.com/models/deepseek-v4-1-flash.html): input $0.15, output $0.60 per 1M (CNY 1/4), 1M context
 - [Gemini 3.8 Flash](https://tools.ezaiops.com/models/gemini-3-8-flash.html): input $0.75, output $3.75 per 1M, 1.05M context
-- [Claude Sonnet 5.5](https://tools.ezaiops.com/models/claude-sonnet-5-5.html): input $2, output $10 per 1M, 1M context
 
 ## Tools
 
-- [LLM token & cost calculator](https://tools.ezaiops.com/tools/token-counter.html): Count tokens and price a prompt across 61 models — per request, day and month, with cache and batch discounts.
+- [LLM token & cost calculator](https://tools.ezaiops.com/tools/token-counter.html): Count tokens and price a prompt across 63 models — per request, day and month, with cache and batch discounts.
 - [JSON formatter & validator](https://tools.ezaiops.com/tools/json-formatter.html): Format, minify and validate JSON, with the exact line and column of the first error.
 - [Regex tester](https://tools.ezaiops.com/tools/regex-tester.html): Test JavaScript regex against live text, with capture groups and replacement preview.
 - [Cron expression explainer](https://tools.ezaiops.com/tools/cron-explainer.html): Turn any cron expression into plain English and the next runs in your timezone.

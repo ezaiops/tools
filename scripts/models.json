@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "models": [
     {
       "id": "gpt-6-3-astra",
@@ -431,6 +431,59 @@
       "note": "Superseded by Claude Fable 5.2 on 2026-11-10; still available under Anthropic's Additional models at the same $10/$50 rate"
     },
     {
+      "id": "claude-opus-5-6",
+      "rank": 5,
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "input": 4.0,
+      "output": 20.0,
+      "cached_input": 0.2,
+      "context": "1M",
+      "note": "Released 2026-12-21 as Anthropic's flagship, succeeding Claude Opus 5.5 at the same $4/$20 with $0.20 cache reads and $5 5-minute / $8 1-hour cache writes. 1M context and 128K max output; thinking is always on and effort defaults to medium. Strong coding and visual/spatial gains, but adaptive thinking, a new tokenizer (~35% more tokens) and safety classifier fallbacks are migration caveats",
+      "specs": {
+        "Model ID": "claude-opus-5-6",
+        "Predecessor": "Claude Opus 5.5",
+        "Context": "1,000,000 tokens",
+        "Max output": "128K tokens",
+        "Input modalities": "Text, image, file",
+        "Thinking": "Adaptive, always on (cannot be disabled)",
+        "Cache write": "$5 (5 min) / $8 (1 hr) per 1M"
+      },
+      "detail": {
+        "verified": "2026-12-24",
+        "faq": [
+          {
+            "q": "How much does Claude Opus 5.6 cost per 1M tokens?",
+            "a": "$4 per 1M input tokens, $20 per 1M output tokens, with cache reads at $0.20 and cache writes at $5 per 1M for 5 minutes or $8 per 1M for 1 hour. That is the same card as Claude Opus 5.5, which it replaces. Fast mode is $8/$40, Batch API takes 50% off, and US data residency or regional endpoints add 10%."
+          },
+          {
+            "q": "What changed from Claude Opus 5.5?",
+            "a": "Anthropic reports a large jump in agentic coding and visual/spatial reasoning: on its published table, FrontierCode 2.0 rises from 47.3% to 57.6%, Terminal-Bench-Science from 58.7% to 79.3%, and the Artificial Analysis Intelligence Index v5.1 from 55 to 65 (at max effort). Those are vendor-run numbers; the API price did not change."
+          },
+          {
+            "q": "What are the migration caveats with Opus 5.6?",
+            "a": "Thinking is mandatory and uses adaptive mode plus an effort level (low/medium/high/xhigh/max, default medium) — disabling thinking, budget_tokens, temperature/top_p/top_k, forced tool_choice and prefill all return 400. Anthropic also notes a newer tokenizer that produces roughly 30-35% more tokens for the same text, full-resolution images costing about 3x more, and a safety classifier that can redirect certain biology, cryptography, pretraining-research and cybersecurity requests to older models."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Claude Opus 5.6 costs",
+            "paras": [
+              "$4 per 1M input tokens and $20 per 1M output tokens, with cache reads at $0.20 — the same card as Opus 5.5. Cache writes are $5 per 1M for a 5-minute TTL or $8 per 1M for 1 hour; batch runs at half price, Fast mode at $8/$40, and US-only or regional endpoints add 10%. The 1M-token context window is flat-rated with no long-context surcharge.",
+              "The headline price is unchanged, but three mechanics raise real cost: the newer tokenizer emits roughly 30-35% more tokens for the same text, full-resolution images cost around 3x more, and thinking is always on and billed as output. A 200K-token prompt with 20K output is about $1.20 uncached; put the shared prefix in cache and the repeated input drops to $0.20 per 1M. Start at the default medium effort rather than max — max effort can be very slow on simple tasks."
+            ]
+          },
+          {
+            "h2": "Same price, a big coding and vision jump",
+            "paras": [
+              "Anthropic released Opus 5.6 on 2026-12-21 alongside Sonnet 5.6, keeping the $4/$20 flagship price. On Anthropic's own comparison table, Opus 5.6 reaches 57.6% on FrontierCode 2.0 versus 44.1% for GPT-6.3 Astra and 47.3% for Opus 5.5, 73.0% on Terminal-Bench 4.1, and 91.4% on BenchCAD 2.1 visual reasoning. Its Artificial Analysis Intelligence Index v5.1 score is 65 at max effort, ahead of Astra's 61 — though Anthropic says AA has not yet independently verified that number, and it is not a sweep: Gemini 4 Neon leads AutomationBench 1.5 at 71.0% versus 63.0%.",
+              "Treat the benchmark table as vendor claims, but the cost story is concrete: Anthropic estimates Opus 5.6 at xhigh effort reaches the intelligence of its own higher-priced Fable 5.2 at about one tenth the per-task cost. The trade-offs are engineering ones — adaptive thinking cannot be turned off, several legacy API parameters now 400, and a safety classifier redirects a small share of biology, cryptography, LLM-pretraining and cybersecurity requests to older models. Log both requested and returned model IDs if that matters to you."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "claude-opus-5-5",
       "rank": 5,
       "name": "Claude Opus 5.5",
@@ -439,7 +492,7 @@
       "output": 20.0,
       "cached_input": 0.2,
       "context": "1M",
-      "note": "Cache hits $0.20 per 1M; 5-minute cache write $5 per 1M"
+      "note": "Superseded by Claude Opus 5.6 on 2026-12-21 at the same $4/$20. Cache hits $0.20 per 1M; 5-minute cache write $5 per 1M"
     },
     {
       "id": "claude-opus-5",
@@ -452,6 +505,59 @@
       "note": "Full 1M context window at the standard rate"
     },
     {
+      "id": "claude-sonnet-5-6",
+      "rank": 8,
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "input": 2.0,
+      "output": 10.0,
+      "cached_input": 0.1,
+      "context": "1M",
+      "note": "Released 2026-12-21 as the Sonnet-class workhorse, succeeding Claude Sonnet 5.5 at the same $2/$10 with $0.10 cache reads and $2.50 5-minute / $4 1-hour cache writes. Default model on claude.ai free tier. 1M context and 128K max output; thinking is always on and default effort drops to medium. Same tokenizer, adaptive-thinking and classifier caveats as Opus 5.6",
+      "specs": {
+        "Model ID": "claude-sonnet-5-6",
+        "Predecessor": "Claude Sonnet 5.5",
+        "Context": "1,000,000 tokens",
+        "Max output": "128K tokens",
+        "Input modalities": "Text, image, file",
+        "Thinking": "Adaptive, always on (cannot be disabled)",
+        "Cache write": "$2.50 (5 min) / $4 (1 hr) per 1M"
+      },
+      "detail": {
+        "verified": "2026-12-24",
+        "faq": [
+          {
+            "q": "How much does Claude Sonnet 5.6 cost per 1M tokens?",
+            "a": "$2 per 1M input tokens, $10 per 1M output tokens, with cache reads at $0.10 and cache writes at $2.50 per 1M for 5 minutes or $4 per 1M for 1 hour. Same card as Claude Sonnet 5.5, which it replaces. Fast mode is $4/$20, Batch API gives 50% off, and US data residency or regional endpoints add 10%."
+          },
+          {
+            "q": "What changed from Claude Sonnet 5.5?",
+            "a": "Anthropic reports a substantial coding and visual improvement at the same price: on its published table, FrontierCode 2.0 jumps from 15% to 47% at medium effort, and the Artificial Analysis Intelligence Index v5.1 rises from 55 to 59. Sonnet 5.6 is also now the default model on the claude.ai free tier. It is not a clean sweep — Terminal-Bench 4.1 slips slightly from 68.8% to 67.9%, and Anthropic notes some professional and clinical tasks score below the previous generation."
+          },
+          {
+            "q": "Is Sonnet 5.6 a drop-in replacement for Sonnet 5.5?",
+            "a": "Pricing and the 1M context are unchanged, but the API has breaking changes shared with Opus 5.6: thinking is always on with adaptive effort (default drops from high to medium), budget_tokens, temperature/top_p/top_k, forced tool_choice and prefill return 400, and the newer tokenizer emits roughly 30-35% more tokens for the same text. Anthropic also estimates Claude Code usage runs about 10% more per task at default effort because more tools are pulled into context."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Claude Sonnet 5.6 costs",
+            "paras": [
+              "$2 per 1M input tokens and $10 per 1M output tokens, with cache reads at $0.10 — identical to Sonnet 5.5. Cache writes are $2.50 per 1M for 5 minutes or $4 per 1M for 1 hour; batch is half price, Fast mode $4/$20, and US-only or regional endpoints add 10%. The flat 1M context has no long-context premium.",
+              "As with Opus 5.6, the unchanged sticker price hides a few cost mechanics: the newer tokenizer produces roughly 30-35% more tokens for the same text, thinking is always on and billed as output, and Anthropic estimates Claude Code at default effort costs about 10% more per task than 5.5 because it pulls more tools into context to verify its work. A 200K-token prompt with 20K output is about $0.60 uncached, or less with a warm prefix cache. Default effort falls from high to medium, so set effort explicitly if you relied on the old depth."
+            ]
+          },
+          {
+            "h2": "The everyday workhorse, now default on the free tier",
+            "paras": [
+              "Anthropic shipped Sonnet 5.6 on 2026-12-21 beside Opus 5.6 at the same $2/$10, and made it the default model for claude.ai free users. It is positioned for high-volume coding, agentic and everyday knowledge work, with a 1M-token context and 128K max output. Anthropic's own table puts its FrontierCode 2.0 score at 47% at medium effort (up from 15% for Sonnet 5.5) and its Intelligence Index v5.1 at 59, level with Gemini 4 Neon and just below GPT-6.3 Astra's 61.",
+              "The gains are not universal: Terminal-Bench 4.1 dips slightly from 68.8% to 67.9%, and the release notes acknowledge some professional and clinical tasks score below 5.5. Migration is the bigger practical issue — adaptive thinking with no off switch, removed legacy API parameters, a denser tokenizer and safety-classifier fallbacks all apply here too. For the hardest reasoning, Opus 5.6 is the step up at double the price."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "claude-sonnet-5-5",
       "rank": 8,
       "name": "Claude Sonnet 5.5",
@@ -460,7 +566,7 @@
       "output": 10.0,
       "cached_input": 0.2,
       "context": "1M",
-      "note": "The everyday workhorse tier"
+      "note": "Everyday workhorse tier, superseded by Claude Sonnet 5.6 on 2026-12-21 at the same $2/$10"
     },
     {
       "id": "claude-sonnet-5",
