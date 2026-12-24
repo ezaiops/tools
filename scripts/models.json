@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "models": [
     {
       "id": "gpt-6-3-astra",
@@ -2022,6 +2022,64 @@
       }
     },
     {
+      "id": "hunyuan-hy4-1-flash",
+      "rank": 16,
+      "name": "Hunyuan Hy4.1 Flash",
+      "provider": "Tencent",
+      "input": 0.035,
+      "output": 0.1405,
+      "cached_input": 0.0015,
+      "context": "1M",
+      "cny": {
+        "input": 0.5,
+        "output": 2,
+        "cached_input": 0.02
+      },
+      "note": "Released and open-weighted 2026-12-24 as the successor to Hy4 Flash at the same mainland rate CNY 0.5/2 per 1M with CNY 0.02 cache reads; international $0.035/$0.1405 with $0.0015 cache reads. ~220B total (63.5B Engram) / 12B active MoE, native text+image, 1M context. OpenAI-compatible API on Tencent Cloud TokenHub and OpenRouter; 25% faster and 30%+ fewer tokens than Hy4 Flash, OSWorld 2.1 74.9% (+6.8 pts), Tencent Hy License (Apache 2.0-based, extra license above $50M ARR or 100M MAU)",
+      "specs": {
+        "Model ID": "tencent/hy4.1-flash",
+        "Predecessor": "Hunyuan Hy4 Flash",
+        "Parameters": "~220B total (63.5B Engram) / 12B active",
+        "Context": "1,048,576 tokens",
+        "Input modalities": "Text, image",
+        "Open weights": "Yes, BF16 / INT4, Tencent Hy License (Apache 2.0-based)",
+        "Cache hit": "CNY 0.02 / $0.0015 per 1M"
+      },
+      "detail": {
+        "verified": "2026-12-25",
+        "faq": [
+          {
+            "q": "How much does Hunyuan Hy4.1 Flash cost per 1M tokens?",
+            "a": "In mainland China, CNY 0.5 per 1M input tokens, CNY 2 per 1M output tokens and CNY 0.02 for cache hits — unchanged from Hy4 Flash. On international channels such as OpenRouter and Tencent Cloud TokenHub it is $0.035 per 1M input, $0.1405 per 1M output and $0.0015 for cache reads."
+          },
+          {
+            "q": "What changed from Hy4 Flash?",
+            "a": "Tencent expanded post-training and added its WorkBuddy Harness into reinforcement learning. In voluntary public-beta feedback it reports 25% faster responses and over 30% fewer total tokens for the same task; on OSWorld 2.1 computer-use tasks the score rises from 68.1% to 74.9%. Office documents, front-end coding and visual/SVG output saw the largest gains, at the same API price."
+          },
+          {
+            "q": "Is Hy4.1 Flash open weight, and what is the license?",
+            "a": "Yes. Tencent released BF16 and INT4 weights on Hugging Face, ModelScope and AtomGit on 2026-12-24, with vLLM and SGLang support at launch. It uses a Tencent Hy License based on Apache 2.0 that requires a separate license for organizations above USD 50M annual revenue or 100M monthly active users providing model API services."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "What Hunyuan Hy4.1 Flash costs",
+            "paras": [
+              "Mainland Tencent Cloud pricing stays at CNY 0.5 per 1M input, CNY 2 per 1M output and CNY 0.02 for cache hits — identical to Hy4 Flash. Internationally, OpenRouter and Tencent Cloud TokenHub list $0.035/$0.1405 with $0.0015 cache reads, among the cheapest multimodal reasoning models on either card. A 200K-token prompt with 20K output costs about CNY 0.14 uncached, or less with a warm cache.",
+              "Because Tencent reports over 30% fewer total tokens per task alongside the 25% speedup, the effective per-task bill is lower than the unchanged token rate suggests. Note that promotional free usage inside Tencent WorkBuddy (through 2027-01-31) is a separate client-side credit system and cannot be converted into API token prices."
+            ]
+          },
+          {
+            "h2": "A same-price, faster Flash iteration",
+            "paras": [
+              "Tencent published and open-weighted Hy4.1 Flash on 2026-12-24, barely five weeks after Hy4 Flash (2026-11-16), keeping the same CNY 0.5/2 price and the same ~220B total / 12B active MoE shape (including 63.5B Engram parameters). The gains come from post-training: WorkBuddy Harness was folded into reinforcement learning and everyday-work data expanded, lifting OSWorld 2.1 computer use from 68.1% to 74.9% and improving office documents, front-end coding and SVG/visual output.",
+              "It ships as BF16 and INT4 weights under an Apache 2.0-based Tencent Hy License, with a separate-license clause for very large API providers, and is available on Tencent Cloud TokenHub, OpenRouter and other platforms. Treat the speed and token-savings numbers as vendor-reported beta feedback rather than independent benchmarks; the flat 1M context and unchanged price make it a low-risk swap from Hy4 Flash."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "hunyuan-hy4-flash",
       "cny": {
         "input": 0.5,
@@ -2035,7 +2093,7 @@
       "output": 0.281,
       "cached_input": 0.003,
       "context": "1M",
-      "note": "Released 2026-11-16 as Tencent's cost-efficient Hy4 sibling: 224B total / 12B active parameters, multimodal, 1M context. Mainland rate CNY 0.5/2 per 1M with CNY 0.02 cache reads. International list is $0.07/$0.281, but OpenRouter and Tencent Cloud TokenHub run a limited-time 50% rate through 2026-11-30 ($0.035/$0.1405). About 1/20 of Hy4's per-task cost",
+      "note": "Superseded by Hunyuan Hy4.1 Flash on 2026-12-24 at the same mainland rate CNY 0.5/2 with CNY 0.02 cache reads. 224B total / 12B active parameters, multimodal, 1M context. International list $0.07/$0.281 with $0.003 cache reads; OpenRouter and Tencent Cloud TokenHub run a 50% rate ($0.035/$0.1405). About 1/20 of Hy4's per-task cost",
       "specs": {
         "Model ID": "tencent/hy4-flash",
         "Parameters": "224B total (64B Engram) / 12B active",

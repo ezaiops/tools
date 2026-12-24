@@ -60,6 +60,7 @@ ALIASES = {
     "mistral-small-4": "mistralai/mistral-small-4",
     "step-5": "stepfun/step-5",
     "amazon-ergo": "amazon/ergo-1.0",
+    "hunyuan-hy4-1-flash": "tencent/hy4.1-flash",
 }
 
 # Tolerances: cents per 1M tokens. Outputs move in coarser steps than inputs.

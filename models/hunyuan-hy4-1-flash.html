@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunyuan Hy4.1 Flash API pricing in 2026: cost per 1M tokens | ezaiops tools</title>
+<meta name="description" content="Hunyuan Hy4.1 Flash costs $0.035 per 1M input tokens and $0.1405 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="canonical" href="https://tools.ezaiops.com/models/hunyuan-hy4-1-flash.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.ezaiops.com/zh/models/hunyuan-hy4-1-flash.html">
+<link rel="alternate" hreflang="en" href="https://tools.ezaiops.com/models/hunyuan-hy4-1-flash.html">
+<link rel="alternate" hreflang="x-default" href="https://tools.ezaiops.com/models/hunyuan-hy4-1-flash.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hunyuan Hy4.1 Flash API pricing in 2026: cost per 1M tokens | ezaiops tools">
+<meta property="og:description" content="Hunyuan Hy4.1 Flash costs $0.035 per 1M input tokens and $0.1405 per 1M output tokens. Context window, caching rates, a quick cost calculator and comparisons with nearby models.">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css?v=20261102a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Hunyuan Hy4.1 Flash cost per 1M tokens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In mainland China, CNY 0.5 per 1M input tokens, CNY 2 per 1M output tokens and CNY 0.02 for cache hits — unchanged from Hy4 Flash. On international channels such as OpenRouter and Tencent Cloud TokenHub it is $0.035 per 1M input, $0.1405 per 1M output and $0.0015 for cache reads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What changed from Hy4 Flash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tencent expanded post-training and added its WorkBuddy Harness into reinforcement learning. In voluntary public-beta feedback it reports 25% faster responses and over 30% fewer total tokens for the same task; on OSWorld 2.1 computer-use tasks the score rises from 68.1% to 74.9%. Office documents, front-end coding and visual/SVG output saw the largest gains, at the same API price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Hy4.1 Flash open weight, and what is the license?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tencent released BF16 and INT4 weights on Hugging Face, ModelScope and AtomGit on 2026-12-24, with vLLM and SGLang support at launch. It uses a Tencent Hy License based on Apache 2.0 that requires a separate license for organizations above USD 50M annual revenue or 100M monthly active users providing model API services."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="logo">ez</span>ezaiops <small>tools</small></a>
+    <nav class="site-nav">
+      <a href="/">Tools</a>
+      <a href="/models/index.html">LLM pricing</a>
+      <a href="https://ezaiops.com/en/" title="ezaiops.com — AI agent observability &amp; LLMOps field notes (in English)">Blog</a>
+      <a href="https://github.com/ezaiops">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap tool-page">
+  <nav class="crumbs"><a href="/">Home</a> / <a href="/models/index.html">LLM pricing</a> / Hunyuan Hy4.1 Flash<a class="main-site-link" href="https://ezaiops.com/en/">ezaiops.com ↗</a></nav>
+
+  <h1>Hunyuan Hy4.1 Flash API pricing: cost per 1M tokens</h1>
+  <p class="lead">Hunyuan Hy4.1 Flash currently costs <strong>$0.035 per 1M input tokens</strong> and
+  <strong>$0.1405 per 1M output tokens</strong> through the Tencent API. Released and open-weighted 2026-12-24 as the successor to Hy4 Flash at the same mainland rate CNY 0.5/2 per 1M with CNY 0.02 cache reads; international $0.035/$0.1405 with $0.0015 cache reads. ~220B total (63.5B Engram) / 12B active MoE, native text+image, 1M context. OpenAI-compatible API on Tencent Cloud TokenHub and OpenRouter; 25% faster and 30%+ fewer tokens than Hy4 Flash, OSWorld 2.1 74.9% (+6.8 pts), Tencent Hy License (Apache 2.0-based, extra license above $50M ARR or 100M MAU).
+  Prices below were verified against official pricing documentation on 2026-12-25.</p>
+
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat"><div class="k">Input / 1M tokens</div><div class="v">$0.035</div></div>
+      <div class="stat"><div class="k">Output / 1M tokens</div><div class="v">$0.1405</div></div>
+      <div class="stat"><div class="k">Output multiple</div><div class="v">4.0×</div></div>
+      <div class="stat"><div class="k">Context window</div><div class="v">1M</div></div>
+    </div>
+    
+
+    <table class="data">
+      <thead><tr><th>Tier</th><th class="num">Input / 1M</th><th class="num">Output / 1M</th></tr></thead>
+      <tbody>
+        <tr><td>Standard rate</td><td class="num">$0.035</td><td class="num">$0.1405</td></tr>
+        
+      </tbody>
+    </table>
+    <dl class="kv-list"><dt>Cached input</dt><dd>$0.0015</dd></dl>
+    <p class="note">Verify current rates on the Tencent pricing page before committing budget —
+    providers adjust prices frequently, and long-context or caching discounts may not show up
+    in the headline numbers.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Quick cost calculator for Hunyuan Hy4.1 Flash</h2>
+    <div class="field-row">
+      <div class="field">
+        <label class="field-label" for="mc-in">Input tokens</label>
+        <input type="number" id="mc-in" class="mono" value="1000000" min="0">
+      </div>
+      <div class="field">
+        <label class="field-label" for="mc-out">Output tokens</label>
+        <input type="number" id="mc-out" class="mono" value="100000" min="0">
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="k">One request (this volume)</div><div class="v" id="mc-cost">—</div></div>
+      <div class="stat"><div class="k">× 1,000 such requests</div><div class="v" id="mc-1k">—</div></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0;font-size:16px">Hunyuan Hy4.1 Flash vs nearby models (blended at a 3:1 input:output ratio)</h2>
+    <table class="data">
+      <thead><tr><th>Model</th><th>Provider</th><th class="num">Input</th><th class="num">Output</th><th class="num">Cached in</th><th>Context</th></tr></thead>
+      <tbody><tr style="background:var(--accent-soft)"><td><strong>Hunyuan Hy4.1 Flash</strong></td><td>Tencent</td><td class="num">$0.035</td><td class="num">$0.1405</td><td class="num">$0.0015</td><td>1M</td></tr><tr><td><a href="/models/hunyuan-hy4-flash.html">Hunyuan Hy4 Flash</a></td><td>Tencent</td><td class="num">$0.07</td><td class="num">$0.281</td><td class="num">$0.003</td><td>1M</td></tr><tr><td><a href="/models/qwen4-35b-a3b.html">Qwen4-35B-A3B</a></td><td>Alibaba</td><td class="num">$0.06</td><td class="num">$0.36</td><td class="num">$0.003</td><td>1M</td></tr><tr><td><a href="/models/mistral-5-nano.html">Mistral 5 Nano</a></td><td>Mistral</td><td class="num">$0.105</td><td class="num">$0.30</td><td class="num">$0.0125</td><td>1M</td></tr><tr><td><a href="/models/mimo-v2-6-flash.html">MiMo V2.6 Flash</a></td><td>Xiaomi</td><td class="num">$0.14</td><td class="num">$0.28</td><td class="num">$0.0028</td><td>1M</td></tr></tbody>
+    </table>
+    <p class="note">The full 64-model comparison lives on the <a href="/models/index.html">pricing hub</a>,
+    and the <a href="/tools/token-counter.html">token &amp; cost calculator</a> will price your actual prompt.</p>
+  </section>
+
+  <section class="prose">
+    <h2>What Hunyuan Hy4.1 Flash costs</h2><p>Mainland Tencent Cloud pricing stays at CNY 0.5 per 1M input, CNY 2 per 1M output and CNY 0.02 for cache hits — identical to Hy4 Flash. Internationally, OpenRouter and Tencent Cloud TokenHub list $0.035/$0.1405 with $0.0015 cache reads, among the cheapest multimodal reasoning models on either card. A 200K-token prompt with 20K output costs about CNY 0.14 uncached, or less with a warm cache.</p><p>Because Tencent reports over 30% fewer total tokens per task alongside the 25% speedup, the effective per-task bill is lower than the unchanged token rate suggests. Note that promotional free usage inside Tencent WorkBuddy (through 2027-01-31) is a separate client-side credit system and cannot be converted into API token prices.</p><h2>A same-price, faster Flash iteration</h2><p>Tencent published and open-weighted Hy4.1 Flash on 2026-12-24, barely five weeks after Hy4 Flash (2026-11-16), keeping the same CNY 0.5/2 price and the same ~220B total / 12B active MoE shape (including 63.5B Engram parameters). The gains come from post-training: WorkBuddy Harness was folded into reinforcement learning and everyday-work data expanded, lifting OSWorld 2.1 computer use from 68.1% to 74.9% and improving office documents, front-end coding and SVG/visual output.</p><p>It ships as BF16 and INT4 weights under an Apache 2.0-based Tencent Hy License, with a separate-license clause for very large API providers, and is available on Tencent Cloud TokenHub, OpenRouter and other platforms. Treat the speed and token-savings numbers as vendor-reported beta feedback rather than independent benchmarks; the flat 1M context and unchanged price make it a low-risk swap from Hy4 Flash.</p>
+
+    <h2>Frequently asked questions</h2>
+    <details class="faq"><summary>How much does Hunyuan Hy4.1 Flash cost per 1M tokens?</summary>
+      <div class="faq-body">In mainland China, CNY 0.5 per 1M input tokens, CNY 2 per 1M output tokens and CNY 0.02 for cache hits — unchanged from Hy4 Flash. On international channels such as OpenRouter and Tencent Cloud TokenHub it is $0.035 per 1M input, $0.1405 per 1M output and $0.0015 for cache reads.</div></details>
+    <details class="faq"><summary>What changed from Hy4 Flash?</summary>
+      <div class="faq-body">Tencent expanded post-training and added its WorkBuddy Harness into reinforcement learning. In voluntary public-beta feedback it reports 25% faster responses and over 30% fewer total tokens for the same task; on OSWorld 2.1 computer-use tasks the score rises from 68.1% to 74.9%. Office documents, front-end coding and visual/SVG output saw the largest gains, at the same API price.</div></details>
+    <details class="faq"><summary>Is Hy4.1 Flash open weight, and what is the license?</summary>
+      <div class="faq-body">Yes. Tencent released BF16 and INT4 weights on Hugging Face, ModelScope and AtomGit on 2026-12-24, with vLLM and SGLang support at launch. It uses a Tencent Hy License based on Apache 2.0 that requires a separate license for organizations above USD 50M annual revenue or 100M monthly active users providing model API services.</div></details>
+    
+  </section>
+
+<div class="ad-slot">
+  <strong>Ad slot</strong>
+  Google AdSense placeholder — activated once the site is approved and has steady traffic.
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Popular tools</h4>
+        <ul>
+          <li><a href="/tools/token-counter.html">LLM token &amp; cost calculator</a></li>
+          <li><a href="/tools/json-formatter.html">JSON formatter</a></li>
+          <li><a href="/tools/regex-tester.html">Regex tester</a></li>
+          <li><a href="/tools/cron-explainer.html">Cron explainer</a></li>
+          <li><a href="/tools/encode-decode.html">Base64 / URL / hash</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LLM pricing</h4>
+        <ul>
+          <li><a href="/models/index.html">All models</a></li>
+          <li><a href="/models/gpt-6-astra.html">GPT-6 Astra pricing</a></li>
+          <li><a href="/models/claude-fable-5-1.html">Claude Fable 5.1 pricing</a></li>
+          <li><a href="/models/gemini-4-argon.html">Gemini 4 Argon pricing</a></li>
+          <li><a href="/models/deepseek-v4-1-flash.html">DeepSeek V4.1 Flash pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="https://ezaiops.com/en/">ezaiops.com</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="https://github.com/ezaiops">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">&copy; <span data-year>2026</span> ezaiops &middot; your input never leaves your browser</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics. Loaded explicitly rather than through the zone's
+     auto_install: that injects at the edge, and GitHub Pages sends HTML with
+     max-age=600, so cached pages never got the script and the reports were
+     undercounting by roughly two thirds. No cookies, no consent banner needed. -->
+
+<script src="/assets/common.js?v=20261102a" defer></script>
+<script src="/assets/models.js?v=20261102a" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var models = (window.EZ_MODELS || {}).models || [];
+  var me = null;
+  for (var i = 0; i < models.length; i++) if (models[i].id === "hunyuan-hy4-1-flash") me = models[i];
+  if (!me) return;
+  // Chinese pages bill in CNY where the provider publishes a mainland rate.
+  // data-zh-static is a server-rendered attribute, so it is readable before the
+  // i18n engine finishes loading; the language check is only a fallback.
+  var zhPage = document.documentElement.hasAttribute("data-zh-static") ||
+               !!(window.ezI18N && window.ezI18N.lang === "zh");
+  var c = zhPage && me.cny ? me.cny : null;
+  var sym = c ? "¥" : "$";
+  // Price the request at the rate its input length actually lands in: mainland
+  // rate cards can break by length (32K / 128K / 256K) and international cards
+  // double past a single threshold. Both bill the whole request at that rate.
+  function ratesFor(tokens) {
+    if (c && c.tiers && c.tiers.length) {
+      for (var i = 0; i < c.tiers.length; i++) {
+        var t = c.tiers[i];
+        if (!t.max || tokens <= t.max) return { in: t.input, out: t.output };
+      }
+      var last = c.tiers[c.tiers.length - 1];
+      return { in: last.input, out: last.output };
+    }
+    var hiIn = c ? c.input_high : me.input_high;
+    var hiOut = c ? c.output_high : me.output_high;
+    if (me.tier_threshold && tokens > me.tier_threshold &&
+        hiIn != null && hiOut != null) return { in: hiIn, out: hiOut };
+    return { in: c ? c.input : me.input, out: c ? c.output : me.output };
+  }
+  var inEl = document.getElementById("mc-in");
+  var outEl = document.getElementById("mc-out");
+  function fmt(n) {
+    if (n <= 0) return sym + "0";
+    if (n < 0.000001) return "<" + sym + "0.000001";
+    var d = n < 0.01 ? 6 : n < 1 ? 4 : 2;
+    return sym + n.toFixed(d);
+  }
+  function recalc() {
+    var ti = Math.max(0, parseFloat(inEl.value || "0") || 0);
+    var to = Math.max(0, parseFloat(outEl.value || "0") || 0);
+    var r = ratesFor(ti);
+    var cost = ti * r.in / 1e6 + to * r.out / 1e6;
+    document.getElementById("mc-cost").textContent = fmt(cost);
+    document.getElementById("mc-1k").textContent = fmt(cost * 1000);
+  }
+  inEl.addEventListener("input", recalc);
+  outEl.addEventListener("input", recalc);
+  recalc();
+});
+</script>
+
+</body>
+</html>

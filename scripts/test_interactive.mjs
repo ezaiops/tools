@@ -145,7 +145,7 @@ console.log("\n== token-counter.html ==");
   check("per-1k cost $", /^\$/.test($("#tc-cost-1k", doc).textContent));
   const rows = $$(doc, "#tc-compare-body tr");
   check("compare table has 8 rows", rows.length === 8, String(rows.length));
-  check("compare sorted asc", /Hunyuan Hy4 Flash|GPT-6 Luna|Qwen4-35B-A3B/.test(rows[0].textContent), rows[0].textContent.slice(0, 60));
+  check("compare sorted asc", /Hunyuan Hy4\.1 Flash|Hunyuan Hy4 Flash|GPT-6 Luna|Qwen4-35B-A3B/.test(rows[0].textContent), rows[0].textContent.slice(0, 60));
   click(win, $("#tc-sample", doc));
   await sleep(400);
   check("sample loads tokens", Number($("#tc-tokens", doc).textContent.replace(/,/g, "")) > 50);
@@ -173,8 +173,8 @@ console.log("\n== token-counter monthly projection ==");
   check("monthly per request", $("#mc-cost-req", doc).textContent === "$0.008000", $("#mc-cost-req", doc).textContent);
   check("monthly total", $("#mc-cost-month", doc).textContent === "$2400.00", $("#mc-cost-month", doc).textContent);
   check("monthly rows = model count", $$(doc, "#mc-rows tr").length === modelN, String($$(doc, "#mc-rows tr").length));
-  check("cheapest row first", /Hunyuan Hy4 Flash/.test($$(doc, "#mc-rows tr")[0].textContent) &&
-    /\$0\.000246/.test($$(doc, "#mc-rows tr")[0].textContent),
+  check("cheapest row first", /Hunyuan Hy4\.1 Flash/.test($$(doc, "#mc-rows tr")[0].textContent) &&
+    /\$0\.000123/.test($$(doc, "#mc-rows tr")[0].textContent),
     $$(doc, "#mc-rows tr")[0].textContent.slice(0, 60));
 
   sel("deepseek-v4-1-flash");
